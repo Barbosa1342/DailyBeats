@@ -1,0 +1,879 @@
+[
+    {
+        "id": "7BOLGsgOMicS0GLmsX940c",
+        "name": "Stratego",
+        "artists": [
+            "Iron Maiden"
+        ],
+        "played_at": "2025-11-16T13:35:21.031Z",
+        "period": "manhã",
+        "duration_ms": 299946,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3kpTSEwdJAzygDttaU0614",
+        "name": "IF NOT FOR YOU",
+        "artists": [
+            "Måneskin"
+        ],
+        "played_at": "2025-11-16T12:40:53.357Z",
+        "period": "manhã",
+        "duration_ms": 194874,
+        "genres": [],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3VygEA5I6WT0pZzl7H4Zhz",
+        "name": "Porcelain",
+        "artists": [
+            "Motionless In White"
+        ],
+        "played_at": "2025-11-16T12:37:26.934Z",
+        "period": "manhã",
+        "duration_ms": 216653,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "0tCTNbL6QW9nSAVGGj0SeJ",
+        "name": "Said & Done",
+        "artists": [
+            "Bad Omens"
+        ],
+        "played_at": "2025-11-16T12:33:53.797Z",
+        "period": "manhã",
+        "duration_ms": 204866,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6TYQRlRci6AkVrN9a5C7ne",
+        "name": "War Pigs - 2009 Remaster",
+        "artists": [
+            "Black Sabbath"
+        ],
+        "played_at": "2025-11-16T12:30:23.306Z",
+        "period": "manhã",
+        "duration_ms": 475000,
+        "genres": [
+            "metal",
+            "heavy metal",
+            "rock",
+            "stoner rock",
+            "doom metal",
+            "hard rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "4nRyBgsqXEP2oPfzaMeZr7",
+        "name": "Once",
+        "artists": [
+            "Pearl Jam"
+        ],
+        "played_at": "2025-11-16T11:49:52.638Z",
+        "period": "manhã",
+        "duration_ms": 231367,
+        "genres": [
+            "grunge",
+            "rock",
+            "post-grunge"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6LNKeK9iJ66iwe16VxG43H",
+        "name": "Disguise",
+        "artists": [
+            "Motionless In White"
+        ],
+        "played_at": "2025-11-16T11:46:22.222Z",
+        "period": "manhã",
+        "duration_ms": 237500,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "6LNKeK9iJ66iwe16VxG43H",
+        "name": "Disguise",
+        "artists": [
+            "Motionless In White"
+        ],
+        "played_at": "2025-11-16T02:20:41.621Z",
+        "period": "noite",
+        "duration_ms": 237500,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "580rW57kzfwsfsUZ5TUfaz",
+        "name": "Strong for Somebody Else",
+        "artists": [
+            "Citizen Soldier"
+        ],
+        "played_at": "2025-11-16T01:59:06.035Z",
+        "period": "noite",
+        "duration_ms": 189000,
+        "genres": [],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3Pysg3zpSc34Aj08HPbl78",
+        "name": "burn down my house",
+        "artists": [
+            "Architects"
+        ],
+        "played_at": "2025-11-16T01:50:11.385Z",
+        "period": "noite",
+        "duration_ms": 259143,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "5rnDNxGSqtmAwGvf1l3lOD",
+        "name": "Deep Blue",
+        "artists": [
+            "ANGRA"
+        ],
+        "played_at": "2025-11-16T01:46:05.917Z",
+        "period": "noite",
+        "duration_ms": 348466,
+        "genres": [
+            "power metal",
+            "symphonic metal",
+            "progressive metal",
+            "speed metal",
+            "metal",
+            "heavy metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3nlGByvetDcS1uomAoiBmy",
+        "name": "The Number of the Beast - 2015 Remaster",
+        "artists": [
+            "Iron Maiden"
+        ],
+        "played_at": "2025-11-16T01:40:06.152Z",
+        "period": "noite",
+        "duration_ms": 290586,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6RksBSj5fFtPkUnL2EE0oe",
+        "name": "Darkness Settles In",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-16T01:35:35.866Z",
+        "period": "noite",
+        "duration_ms": 281803,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "6RksBSj5fFtPkUnL2EE0oe",
+        "name": "Darkness Settles In",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T19:45:48.515Z",
+        "period": "tarde",
+        "duration_ms": 281803,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "7mfMTQ21RSVhUw778ymlyV",
+        "name": "deep fake",
+        "artists": [
+            "Architects"
+        ],
+        "played_at": "2025-11-15T18:17:18.081Z",
+        "period": "tarde",
+        "duration_ms": 213871,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "1QV9X9kDPNsbS1sHu5kXuI",
+        "name": "Truth Or Dare",
+        "artists": [
+            "Bad Wolves"
+        ],
+        "played_at": "2025-11-15T18:13:30.154Z",
+        "period": "tarde",
+        "duration_ms": 212498,
+        "genres": [
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "7oLxSujmdAJVr8VZAlgDgm",
+        "name": "Reach A Little Longer",
+        "artists": [
+            "Allen Lande"
+        ],
+        "played_at": "2025-11-15T18:09:45.704Z",
+        "period": "tarde",
+        "duration_ms": 326054,
+        "genres": [
+            "power metal",
+            "progressive metal",
+            "aor",
+            "arena rock",
+            "symphonic metal",
+            "heavy metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3GiJq4AQK7324mfIQbpiTf",
+        "name": "Custer",
+        "artists": [
+            "Slipknot"
+        ],
+        "played_at": "2025-11-15T17:22:52.188Z",
+        "period": "tarde",
+        "duration_ms": 254466,
+        "genres": [
+            "nu metal",
+            "metal",
+            "alternative metal",
+            "rap metal",
+            "heavy metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "42ZVk59gT4tMlrZmd8Ijxf",
+        "name": "Indestructible",
+        "artists": [
+            "Disturbed"
+        ],
+        "played_at": "2025-11-15T17:21:26.281Z",
+        "period": "tarde",
+        "duration_ms": 278026,
+        "genres": [
+            "metal",
+            "nu metal",
+            "alternative metal",
+            "rap metal",
+            "hard rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "28pN19lOLb7o6CZlCAcflX",
+        "name": "Judgement Day",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T17:14:54.917Z",
+        "period": "tarde",
+        "duration_ms": 292804,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "00m4l50PbybHlkYpRSFvI8",
+        "name": "An Insatiable Hunger",
+        "artists": [
+            "Upon A Burning Body"
+        ],
+        "played_at": "2025-11-15T17:09:53.560Z",
+        "period": "tarde",
+        "duration_ms": 170268,
+        "genres": [
+            "deathcore",
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "0snQkGI5qnAmohLE7jTsTn",
+        "name": "Toxicity",
+        "artists": [
+            "System Of A Down"
+        ],
+        "played_at": "2025-11-15T17:07:00.955Z",
+        "period": "tarde",
+        "duration_ms": 218933,
+        "genres": [
+            "nu metal",
+            "metal",
+            "alternative metal",
+            "rap metal",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "1Xt5UE21As64Jll20JMrxV",
+        "name": "Never Wrong",
+        "artists": [
+            "Disturbed"
+        ],
+        "played_at": "2025-11-15T17:02:07.974Z",
+        "period": "tarde",
+        "duration_ms": 213053,
+        "genres": [
+            "metal",
+            "nu metal",
+            "alternative metal",
+            "rap metal",
+            "hard rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "5d0CEohvmvqcizfc0cXn1t",
+        "name": "Manic",
+        "artists": [
+            "Wage War"
+        ],
+        "played_at": "2025-11-15T16:58:42.166Z",
+        "period": "tarde",
+        "duration_ms": 164666,
+        "genres": [
+            "metalcore",
+            "metal",
+            "deathcore",
+            "djent"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6i7IXg8j7ZngiEOgBYjkhw",
+        "name": "Sweating Bullets - Remastered 2004",
+        "artists": [
+            "Megadeth"
+        ],
+        "played_at": "2025-11-15T16:54:18.865Z",
+        "period": "tarde",
+        "duration_ms": 327040,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "1BbocHcTYAu0wCS4NqgRsI",
+        "name": "Architecture Of Aggression",
+        "artists": [
+            "Megadeth"
+        ],
+        "played_at": "2025-11-15T16:37:07.011Z",
+        "period": "tarde",
+        "duration_ms": 219800,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "51TG9W3y9qyO8BY5RXKgnZ",
+        "name": "Symphony Of Destruction",
+        "artists": [
+            "Megadeth"
+        ],
+        "played_at": "2025-11-15T16:10:18.987Z",
+        "period": "tarde",
+        "duration_ms": 246733,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "75lwu2RtEifLzaSLkbFcNe",
+        "name": "I Don't Care",
+        "artists": [
+            "Megadeth"
+        ],
+        "played_at": "2025-11-15T16:05:51.544Z",
+        "period": "tarde",
+        "duration_ms": 189915,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "4u7EnebtmKWzUH433cf5Qv",
+        "name": "Bohemian Rhapsody - Remastered 2011",
+        "artists": [
+            "Queen"
+        ],
+        "played_at": "2025-11-15T15:51:56.607Z",
+        "period": "tarde",
+        "duration_ms": 354320,
+        "genres": [
+            "classic rock",
+            "rock",
+            "glam rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "7GYch7s7LO8D38gopq239l",
+        "name": "Broken Like Me",
+        "artists": [
+            "Citizen Soldier"
+        ],
+        "played_at": "2025-11-15T15:46:15.324Z",
+        "period": "tarde",
+        "duration_ms": 172124,
+        "genres": [],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "20eY1iHCeGknUmolCjYFoG",
+        "name": "Limits",
+        "artists": [
+            "Bad Omens"
+        ],
+        "played_at": "2025-11-15T15:43:32.298Z",
+        "period": "tarde",
+        "duration_ms": 207854,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6W21LNLz9Sw7sUSNWMSHRu",
+        "name": "Freak On a Leash",
+        "artists": [
+            "Korn"
+        ],
+        "played_at": "2025-11-15T15:39:43.105Z",
+        "period": "tarde",
+        "duration_ms": 255733,
+        "genres": [
+            "nu metal",
+            "metal",
+            "rap metal",
+            "alternative metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "469rBLYJUZHMJLtq2Wch3h",
+        "name": "Hallowed Be Thy Name - 2015 Remaster",
+        "artists": [
+            "Iron Maiden"
+        ],
+        "played_at": "2025-11-15T15:35:13.078Z",
+        "period": "tarde",
+        "duration_ms": 431093,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "54yLLvpezvPO1lA3GspiZj",
+        "name": "Holy Diver",
+        "artists": [
+            "Dio"
+        ],
+        "played_at": "2025-11-15T15:27:13.332Z",
+        "period": "tarde",
+        "duration_ms": 340640,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "glam metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "54gHtLZx6LzToQBuHmIQHc",
+        "name": "Don't Tell Me (feat. Ann Wilson)",
+        "artists": [
+            "Disturbed",
+            "Ann Wilson"
+        ],
+        "played_at": "2025-11-15T15:21:42.995Z",
+        "period": "tarde",
+        "duration_ms": 271515,
+        "genres": [
+            "metal",
+            "nu metal",
+            "alternative metal",
+            "rap metal",
+            "hard rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "4f93GSR5GQfvwPWdPwMZlD",
+        "name": "The Night Does Not Belong To God",
+        "artists": [
+            "Sleep Token"
+        ],
+        "played_at": "2025-11-15T15:17:28.671Z",
+        "period": "tarde",
+        "duration_ms": 303506,
+        "genres": [
+            "progressive metal",
+            "metalcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "08mG3Y1vljYA6bvDt4Wqkj",
+        "name": "Back In Black",
+        "artists": [
+            "AC/DC"
+        ],
+        "played_at": "2025-11-15T15:06:13.235Z",
+        "period": "tarde",
+        "duration_ms": 255493,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "08mG3Y1vljYA6bvDt4Wqkj",
+        "name": "Back In Black",
+        "artists": [
+            "AC/DC"
+        ],
+        "played_at": "2025-11-15T15:00:50.560Z",
+        "period": "tarde",
+        "duration_ms": 255493,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "73QoCfWJJWbRYmm5nCH5Y2",
+        "name": "Sign Of Life",
+        "artists": [
+            "Motionless In White"
+        ],
+        "played_at": "2025-11-15T12:53:27.001Z",
+        "period": "manhã",
+        "duration_ms": 220066,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6gauGKUQgLotQyVWB6eW9U",
+        "name": "Tide Of Changes - Part I",
+        "artists": [
+            "ANGRA"
+        ],
+        "played_at": "2025-11-15T12:49:47.280Z",
+        "period": "manhã",
+        "duration_ms": 75293,
+        "genres": [
+            "power metal",
+            "symphonic metal",
+            "progressive metal",
+            "speed metal",
+            "metal",
+            "heavy metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "1yORwrLynitfD8HoPipXlg",
+        "name": "OWN MY MIND",
+        "artists": [
+            "Måneskin"
+        ],
+        "played_at": "2025-11-15T12:48:26.989Z",
+        "period": "manhã",
+        "duration_ms": 191856,
+        "genres": [],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "5f2uoq4GfpeViLcsP3FtES",
+        "name": "My Nemesis",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T12:45:27.323Z",
+        "period": "manhã",
+        "duration_ms": 215871,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "70LcF31zb1H0PyJoS1Sx1r",
+        "name": "Creep",
+        "artists": [
+            "Radiohead"
+        ],
+        "played_at": "2025-11-15T12:41:27.860Z",
+        "period": "manhã",
+        "duration_ms": 238640,
+        "genres": [
+            "art rock",
+            "alternative rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "4WG7Z3bNM3iE4vCYcXsxNx",
+        "name": "Cult of Personality (2023 Remaster)",
+        "artists": [
+            "Living Colour"
+        ],
+        "played_at": "2025-11-15T12:37:27.319Z",
+        "period": "manhã",
+        "duration_ms": 294532,
+        "genres": [
+            "funk rock",
+            "hard rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6jaJVPLZOME4TtgW1Es5NT",
+        "name": "Modern Misery",
+        "artists": [
+            "Architects"
+        ],
+        "played_at": "2025-11-15T12:32:59.124Z",
+        "period": "manhã",
+        "duration_ms": 253440,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "0DkmhHO4yyqCJFjosmmWPU",
+        "name": "Almost Easy",
+        "artists": [
+            "Avenged Sevenfold"
+        ],
+        "played_at": "2025-11-15T12:28:29.407Z",
+        "period": "manhã",
+        "duration_ms": 234093,
+        "genres": [
+            "metal",
+            "alternative metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "3Wqksj2gO4wcxWMwjAZ8AE",
+        "name": "We Become The Night",
+        "artists": [
+            "Motionless In White"
+        ],
+        "played_at": "2025-11-15T12:24:38.715Z",
+        "period": "manhã",
+        "duration_ms": 211841,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    },
+    {
+        "id": "6hbAVcAB0mQVXMPubZnwuL",
+        "name": "The End",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T12:20:57.099Z",
+        "period": "manhã",
+        "duration_ms": 223199,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "6hbAVcAB0mQVXMPubZnwuL",
+        "name": "The End",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T11:47:33.546Z",
+        "period": "manhã",
+        "duration_ms": 223199,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 2
+    },
+    {
+        "id": "11Ojp7JniVvwd0gmgvyKkd",
+        "name": "Wrong Side of Heaven",
+        "artists": [
+            "Five Finger Death Punch"
+        ],
+        "played_at": "2025-11-15T02:12:49.766Z",
+        "period": "noite",
+        "duration_ms": 271000,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {},
+        "play_count": 1
+    }
+]

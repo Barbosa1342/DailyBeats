@@ -1,0 +1,4244 @@
+[
+    {
+        "id": "163Kb2pSLLduhfbO6Zn0sL",
+        "name": "Inside Out",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-18T21:21:30.498Z",
+        "period": "noite",
+        "duration_ms": 226348,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "0CRXtwDkyX0VpkDcaTtG99",
+        "name": "Holding on to Smoke",
+        "artists": [
+            {
+                "name": "Motionless In White",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-18T21:02:26.588Z",
+        "period": "noite",
+        "duration_ms": 254042,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 4.81e-05,
+            "danceability": 0.479,
+            "energy": 0.954,
+            "instrumentalness": 0.0,
+            "key": 0,
+            "liveness": 0.338,
+            "loudness": -3.47,
+            "mode": 0,
+            "speechiness": 0.094,
+            "tempo": 137.014,
+            "valence": 0.556
+        }
+    },
+    {
+        "id": "5FjRyRqZlgrM4tfzVhIKGA",
+        "name": "GOSSIP (feat. Tom Morello)",
+        "artists": [
+            {
+                "name": "Måneskin",
+                "id": "0lAWpj5szCSwM4rUMHYmrr"
+            },
+            {
+                "name": "Tom Morello",
+                "id": "74NBPbyyftqJ4SpDZ4c1Ed"
+            }
+        ],
+        "played_at": "2025-11-18T20:58:26.624Z",
+        "period": "tarde",
+        "duration_ms": 168280,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.00181,
+            "danceability": 0.704,
+            "energy": 0.821,
+            "instrumentalness": 0.0,
+            "key": 9,
+            "liveness": 0.0981,
+            "loudness": -2.974,
+            "mode": 1,
+            "speechiness": 0.0624,
+            "tempo": 139.916,
+            "valence": 0.915
+        }
+    },
+    {
+        "id": "6ppPNxdwG8A5Ed8DlNLV6I",
+        "name": "Don't Talk To Strangers",
+        "artists": [
+            {
+                "name": "Dio",
+                "id": "4CYeVo5iZbtYGBN4Isc3n6"
+            }
+        ],
+        "played_at": "2025-11-18T20:54:26.517Z",
+        "period": "tarde",
+        "duration_ms": 291093,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "glam metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00802,
+            "danceability": 0.352,
+            "energy": 0.892,
+            "instrumentalness": 0.176,
+            "key": 2,
+            "liveness": 0.126,
+            "loudness": -7.695,
+            "mode": 0,
+            "speechiness": 0.0841,
+            "tempo": 132.684,
+            "valence": 0.283
+        }
+    },
+    {
+        "id": "3h92wnbZ8xgX3j1CaqkT6r",
+        "name": "Explosions",
+        "artists": [
+            {
+                "name": "Three Days Grace",
+                "id": "2xiIXseIJcq3nG7C8fHeBj"
+            }
+        ],
+        "played_at": "2025-11-18T17:31:00.348Z",
+        "period": "tarde",
+        "duration_ms": 207342,
+        "genres": [
+            "post-grunge",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.001,
+            "danceability": 0.512,
+            "energy": 0.723,
+            "instrumentalness": 0.0,
+            "key": 6,
+            "liveness": 0.286,
+            "loudness": -3.973,
+            "mode": 0,
+            "speechiness": 0.033,
+            "tempo": 112.965,
+            "valence": 0.374
+        }
+    },
+    {
+        "id": "11Ojp7JniVvwd0gmgvyKkd",
+        "name": "Wrong Side of Heaven",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-18T15:47:41.871Z",
+        "period": "tarde",
+        "duration_ms": 271000,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00721,
+            "danceability": 0.481,
+            "energy": 0.932,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.337,
+            "loudness": -4.592,
+            "mode": 0,
+            "speechiness": 0.083,
+            "tempo": 149.992,
+            "valence": 0.543
+        }
+    },
+    {
+        "id": "7M8eZBRTD9QNasEVReEM0H",
+        "name": "IGYEIH",
+        "artists": [
+            {
+                "name": "Linkin Park",
+                "id": "6XyY86QOPPrYVGvF9ch6wz"
+            }
+        ],
+        "played_at": "2025-11-18T15:36:07.835Z",
+        "period": "tarde",
+        "duration_ms": 209083,
+        "genres": [
+            "nu metal",
+            "rap metal",
+            "rock",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00227,
+            "danceability": 0.442,
+            "energy": 0.968,
+            "instrumentalness": 1.53e-05,
+            "key": 2,
+            "liveness": 0.296,
+            "loudness": -3.417,
+            "mode": 1,
+            "speechiness": 0.126,
+            "tempo": 159.974,
+            "valence": 0.308
+        }
+    },
+    {
+        "id": "4pIKFpwflOdhYNIRmPTj3E",
+        "name": "Dance Macabre",
+        "artists": [
+            {
+                "name": "Ghost",
+                "id": "1Qp56T7n950O3EGMsSl81D"
+            }
+        ],
+        "played_at": "2025-11-18T15:33:07.389Z",
+        "period": "tarde",
+        "duration_ms": 219720,
+        "genres": [
+            "metal",
+            "hard rock"
+        ],
+        "audio_features": {
+            "acousticness": 1.93e-05,
+            "danceability": 0.619,
+            "energy": 0.696,
+            "instrumentalness": 0.00555,
+            "key": 7,
+            "liveness": 0.38,
+            "loudness": -6.263,
+            "mode": 0,
+            "speechiness": 0.0315,
+            "tempo": 125.984,
+            "valence": 0.727
+        }
+    },
+    {
+        "id": "3SjAqPwaUBQyp300G2WrJp",
+        "name": "Alone With Myself",
+        "artists": [
+            {
+                "name": "Citizen Soldier",
+                "id": "7fM0h2CG7zKqKc0jEa1b4R"
+            }
+        ],
+        "played_at": "2025-11-18T15:29:29.742Z",
+        "period": "tarde",
+        "duration_ms": 171428,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.0151,
+            "danceability": 0.428,
+            "energy": 0.771,
+            "instrumentalness": 0.0,
+            "key": 9,
+            "liveness": 0.0804,
+            "loudness": -4.078,
+            "mode": 0,
+            "speechiness": 0.0723,
+            "tempo": 140.079,
+            "valence": 0.473
+        }
+    },
+    {
+        "id": "6lXECPIIcucEYXgdTe9vZG",
+        "name": "Man of War",
+        "artists": [
+            {
+                "name": "Sabaton",
+                "id": "2pH3wEn4eYlMMIIQyKPbVR"
+            }
+        ],
+        "played_at": "2025-11-18T15:26:30.973Z",
+        "period": "tarde",
+        "duration_ms": 227586,
+        "genres": [
+            "power metal",
+            "metal",
+            "heavy metal",
+            "symphonic metal",
+            "folk metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000213,
+            "danceability": 0.595,
+            "energy": 0.933,
+            "instrumentalness": 6.26e-05,
+            "key": 6,
+            "liveness": 0.274,
+            "loudness": -4.851,
+            "mode": 0,
+            "speechiness": 0.0607,
+            "tempo": 116.037,
+            "valence": 0.163
+        }
+    },
+    {
+        "id": "5JQaG1VrTu4fbieUsDUdrt",
+        "name": "Play the Game Tonight",
+        "artists": [
+            {
+                "name": "Kansas",
+                "id": "2hl0xAkS2AIRAu23TVMBG1"
+            }
+        ],
+        "played_at": "2025-11-18T15:20:37.801Z",
+        "period": "tarde",
+        "duration_ms": 207786,
+        "genres": [
+            "classic rock",
+            "progressive rock",
+            "aor"
+        ],
+        "audio_features": {
+            "acousticness": 0.208,
+            "danceability": 0.641,
+            "energy": 0.629,
+            "instrumentalness": 1.58e-06,
+            "key": 2,
+            "liveness": 0.0674,
+            "loudness": -8.709,
+            "mode": 0,
+            "speechiness": 0.0328,
+            "tempo": 118.129,
+            "valence": 0.253
+        }
+    },
+    {
+        "id": "7snQQk1zcKl8gZ92AnueZW",
+        "name": "Sweet Child O' Mine",
+        "artists": [
+            {
+                "name": "Guns N' Roses",
+                "id": "3qm84nBOXUEQ2vnTfUTTFC"
+            }
+        ],
+        "played_at": "2025-11-18T15:17:07.922Z",
+        "period": "tarde",
+        "duration_ms": 356066,
+        "genres": [
+            "rock",
+            "glam metal",
+            "hard rock",
+            "classic rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.09,
+            "danceability": 0.445,
+            "energy": 0.952,
+            "instrumentalness": 0.0843,
+            "key": 6,
+            "liveness": 0.112,
+            "loudness": -5.321,
+            "mode": 1,
+            "speechiness": 0.0522,
+            "tempo": 125.304,
+            "valence": 0.624
+        }
+    },
+    {
+        "id": "5mY6WIHXoBsOCSyQxrTg0E",
+        "name": "VALENTINE",
+        "artists": [
+            {
+                "name": "Måneskin",
+                "id": "0lAWpj5szCSwM4rUMHYmrr"
+            }
+        ],
+        "played_at": "2025-11-18T15:11:08.522Z",
+        "period": "tarde",
+        "duration_ms": 216997,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.00706,
+            "danceability": 0.475,
+            "energy": 0.716,
+            "instrumentalness": 7.28e-06,
+            "key": 2,
+            "liveness": 0.13,
+            "loudness": -4.526,
+            "mode": 0,
+            "speechiness": 0.0277,
+            "tempo": 94.967,
+            "valence": 0.217
+        }
+    },
+    {
+        "id": "3yC1soClolbb2jFH7XIPqd",
+        "name": "Everything Ends",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-18T15:07:37.707Z",
+        "period": "tarde",
+        "duration_ms": 220000,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000401,
+            "danceability": 0.549,
+            "energy": 0.89,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.296,
+            "loudness": -4.439,
+            "mode": 0,
+            "speechiness": 0.0623,
+            "tempo": 99.975,
+            "valence": 0.431
+        }
+    },
+    {
+        "id": "3zwmW1gM4E8FlHXV5nE16u",
+        "name": "Be Yourself",
+        "artists": [
+            {
+                "name": "Audioslave",
+                "id": "2ziB7fzrXBoh1HUPS6sVFn"
+            }
+        ],
+        "played_at": "2025-11-18T15:01:37.793Z",
+        "period": "tarde",
+        "duration_ms": 278973,
+        "genres": [
+            "grunge",
+            "post-grunge",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.143,
+            "danceability": 0.423,
+            "energy": 0.845,
+            "instrumentalness": 5.07e-06,
+            "key": 11,
+            "liveness": 0.213,
+            "loudness": -3.509,
+            "mode": 0,
+            "speechiness": 0.0559,
+            "tempo": 116.602,
+            "valence": 0.317
+        }
+    },
+    {
+        "id": "21tuvt3CXIsNquc32v8jpc",
+        "name": "Show Me How to Live",
+        "artists": [
+            {
+                "name": "Audioslave",
+                "id": "2ziB7fzrXBoh1HUPS6sVFn"
+            }
+        ],
+        "played_at": "2025-11-18T14:56:36.758Z",
+        "period": "manha",
+        "duration_ms": 277840,
+        "genres": [
+            "grunge",
+            "post-grunge",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000336,
+            "danceability": 0.433,
+            "energy": 0.854,
+            "instrumentalness": 0.000177,
+            "key": 9,
+            "liveness": 0.162,
+            "loudness": -3.868,
+            "mode": 1,
+            "speechiness": 0.0483,
+            "tempo": 89.4,
+            "valence": 0.368
+        }
+    },
+    {
+        "id": "21tuvt3CXIsNquc32v8jpc",
+        "name": "Show Me How to Live",
+        "artists": [
+            {
+                "name": "Audioslave",
+                "id": "2ziB7fzrXBoh1HUPS6sVFn"
+            }
+        ],
+        "played_at": "2025-11-18T14:56:20.483Z",
+        "period": "manha",
+        "duration_ms": 277840,
+        "genres": [
+            "grunge",
+            "post-grunge",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000336,
+            "danceability": 0.433,
+            "energy": 0.854,
+            "instrumentalness": 0.000177,
+            "key": 9,
+            "liveness": 0.162,
+            "loudness": -3.868,
+            "mode": 1,
+            "speechiness": 0.0483,
+            "tempo": 89.4,
+            "valence": 0.368
+        }
+    },
+    {
+        "id": "2xt2piJx6jlFkjS77YiqpL",
+        "name": "Like a Stone",
+        "artists": [
+            {
+                "name": "Audioslave",
+                "id": "2ziB7fzrXBoh1HUPS6sVFn"
+            }
+        ],
+        "played_at": "2025-11-18T14:22:17.938Z",
+        "period": "manha",
+        "duration_ms": 293960,
+        "genres": [
+            "grunge",
+            "post-grunge",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00797,
+            "danceability": 0.614,
+            "energy": 0.568,
+            "instrumentalness": 0.0,
+            "key": 7,
+            "liveness": 0.0997,
+            "loudness": -5.477,
+            "mode": 0,
+            "speechiness": 0.0276,
+            "tempo": 107.849,
+            "valence": 0.516
+        }
+    },
+    {
+        "id": "3qwQO957WUbTw8A2Ifat4E",
+        "name": "All I Need to Know",
+        "artists": [
+            {
+                "name": "Thousand Foot Krutch",
+                "id": "49bzE5vRBRIota4qeHtQM8"
+            }
+        ],
+        "played_at": "2025-11-18T01:33:25.351Z",
+        "period": "noite",
+        "duration_ms": 249517,
+        "genres": [
+            "christian rock",
+            "christian alternative rock",
+            "rap metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.0357,
+            "danceability": 0.616,
+            "energy": 0.691,
+            "instrumentalness": 0.0,
+            "key": 2,
+            "liveness": 0.286,
+            "loudness": -8.064,
+            "mode": 1,
+            "speechiness": 0.0309,
+            "tempo": 83.942,
+            "valence": 0.638
+        }
+    },
+    {
+        "id": "4vBTK3IquVNgibWEVZFvuC",
+        "name": "Still of the Night - 2017 Remaster",
+        "artists": [
+            {
+                "name": "Whitesnake",
+                "id": "27T030eWyCQRmDyuvr1kxY"
+            }
+        ],
+        "played_at": "2025-11-17T20:07:15.251Z",
+        "period": "tarde",
+        "duration_ms": 399693,
+        "genres": [
+            "glam metal",
+            "glam rock",
+            "hard rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00582,
+            "danceability": 0.403,
+            "energy": 0.88,
+            "instrumentalness": 0.000508,
+            "key": 0,
+            "liveness": 0.319,
+            "loudness": -5.872,
+            "mode": 1,
+            "speechiness": 0.0532,
+            "tempo": 100.457,
+            "valence": 0.235
+        }
+    },
+    {
+        "id": "02VByGqsRsmSH7KDsqn6pq",
+        "name": "The Bottom of My Soul",
+        "artists": [
+            {
+                "name": "ANGRA",
+                "id": "7IAXZaLTb6nkJr8RmVPn5y"
+            }
+        ],
+        "played_at": "2025-11-17T20:00:46.298Z",
+        "period": "tarde",
+        "duration_ms": 259413,
+        "genres": [
+            "power metal",
+            "symphonic metal",
+            "progressive metal",
+            "speed metal",
+            "metal",
+            "heavy metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.0222,
+            "danceability": 0.445,
+            "energy": 0.778,
+            "instrumentalness": 3.18e-06,
+            "key": 5,
+            "liveness": 0.0985,
+            "loudness": -6.01,
+            "mode": 1,
+            "speechiness": 0.0414,
+            "tempo": 138.051,
+            "valence": 0.154
+        }
+    },
+    {
+        "id": "6gauGKUQgLotQyVWB6eW9U",
+        "name": "Tide Of Changes - Part I",
+        "artists": [
+            {
+                "name": "ANGRA",
+                "id": "7IAXZaLTb6nkJr8RmVPn5y"
+            }
+        ],
+        "played_at": "2025-11-17T19:56:15.337Z",
+        "period": "tarde",
+        "duration_ms": 75293,
+        "genres": [
+            "power metal",
+            "symphonic metal",
+            "progressive metal",
+            "speed metal",
+            "metal",
+            "heavy metal"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "0CRXtwDkyX0VpkDcaTtG99",
+        "name": "Holding on to Smoke",
+        "artists": [
+            {
+                "name": "Motionless In White",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-17T14:58:53.645Z",
+        "period": "manha",
+        "duration_ms": 254042,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 4.81e-05,
+            "danceability": 0.479,
+            "energy": 0.954,
+            "instrumentalness": 0.0,
+            "key": 0,
+            "liveness": 0.338,
+            "loudness": -3.47,
+            "mode": 0,
+            "speechiness": 0.094,
+            "tempo": 137.014,
+            "valence": 0.556
+        }
+    },
+    {
+        "id": "0CRXtwDkyX0VpkDcaTtG99",
+        "name": "Holding on to Smoke",
+        "artists": [
+            {
+                "name": "Motionless In White",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-17T14:11:38.969Z",
+        "period": "manha",
+        "duration_ms": 254042,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 4.81e-05,
+            "danceability": 0.479,
+            "energy": 0.954,
+            "instrumentalness": 0.0,
+            "key": 0,
+            "liveness": 0.338,
+            "loudness": -3.47,
+            "mode": 0,
+            "speechiness": 0.094,
+            "tempo": 137.014,
+            "valence": 0.556
+        }
+    },
+    {
+        "id": "262uuzoehXjnAdbwUFas3P",
+        "name": "Masterpiece: Motion Picture Collection",
+        "artists": [
+            {
+                "name": "Motionless In White",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-17T14:07:39.105Z",
+        "period": "manha",
+        "duration_ms": 235636,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.465,
+            "danceability": 0.315,
+            "energy": 0.668,
+            "instrumentalness": 0.0,
+            "key": 10,
+            "liveness": 0.155,
+            "loudness": -7.36,
+            "mode": 0,
+            "speechiness": 0.0433,
+            "tempo": 82.472,
+            "valence": 0.369
+        }
+    },
+    {
+        "id": "69QHm3pustz01CJRwdo20z",
+        "name": "Hells Bells",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T14:05:59.387Z",
+        "period": "manha",
+        "duration_ms": 312293,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.00532,
+            "danceability": 0.389,
+            "energy": 0.873,
+            "instrumentalness": 0.0055,
+            "key": 4,
+            "liveness": 0.273,
+            "loudness": -4.768,
+            "mode": 0,
+            "speechiness": 0.0475,
+            "tempo": 106.767,
+            "valence": 0.303
+        }
+    },
+    {
+        "id": "6rAy2MsMUabbqu2VygrblP",
+        "name": "Givin the Dog a Bone",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T14:03:20.154Z",
+        "period": "manha",
+        "duration_ms": 211760,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.0704,
+            "danceability": 0.525,
+            "energy": 0.975,
+            "instrumentalness": 2.22e-05,
+            "key": 2,
+            "liveness": 0.231,
+            "loudness": -4.372,
+            "mode": 1,
+            "speechiness": 0.0572,
+            "tempo": 132.686,
+            "valence": 0.736
+        }
+    },
+    {
+        "id": "6Th6ND8RQPywiyelecP5Lf",
+        "name": "What Do You Do for Money Honey",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T13:49:51.476Z",
+        "period": "manha",
+        "duration_ms": 215533,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.00533,
+            "danceability": 0.532,
+            "energy": 0.858,
+            "instrumentalness": 2.13e-06,
+            "key": 9,
+            "liveness": 0.751,
+            "loudness": -5.023,
+            "mode": 1,
+            "speechiness": 0.0599,
+            "tempo": 125.698,
+            "valence": 0.495
+        }
+    },
+    {
+        "id": "0C80GCp0mMuBzLf3EAXqxv",
+        "name": "Shoot to Thrill",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T13:46:14.822Z",
+        "period": "manha",
+        "duration_ms": 317426,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.000239,
+            "danceability": 0.457,
+            "energy": 0.904,
+            "instrumentalness": 0.0879,
+            "key": 2,
+            "liveness": 0.396,
+            "loudness": -5.303,
+            "mode": 1,
+            "speechiness": 0.0747,
+            "tempo": 141.038,
+            "valence": 0.48
+        }
+    },
+    {
+        "id": "69QHm3pustz01CJRwdo20z",
+        "name": "Hells Bells",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T13:42:25.718Z",
+        "period": "manha",
+        "duration_ms": 312293,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.00532,
+            "danceability": 0.389,
+            "energy": 0.873,
+            "instrumentalness": 0.0055,
+            "key": 4,
+            "liveness": 0.273,
+            "loudness": -4.768,
+            "mode": 0,
+            "speechiness": 0.0475,
+            "tempo": 106.767,
+            "valence": 0.303
+        }
+    },
+    {
+        "id": "69QHm3pustz01CJRwdo20z",
+        "name": "Hells Bells",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T13:00:24.186Z",
+        "period": "manha",
+        "duration_ms": 312293,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.00532,
+            "danceability": 0.389,
+            "energy": 0.873,
+            "instrumentalness": 0.0055,
+            "key": 4,
+            "liveness": 0.273,
+            "loudness": -4.768,
+            "mode": 0,
+            "speechiness": 0.0475,
+            "tempo": 106.767,
+            "valence": 0.303
+        }
+    },
+    {
+        "id": "64BbK9SFKH2jk86U3dGj2P",
+        "name": "Otherside",
+        "artists": [
+            {
+                "name": "Red Hot Chili Peppers",
+                "id": "5eAWCfyUhZtHHtBdNk56l1"
+            }
+        ],
+        "played_at": "2025-11-17T11:52:54.731Z",
+        "period": "manha",
+        "duration_ms": 255373,
+        "genres": [
+            "funk rock",
+            "alternative rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00316,
+            "danceability": 0.458,
+            "energy": 0.795,
+            "instrumentalness": 0.000202,
+            "key": 0,
+            "liveness": 0.0756,
+            "loudness": -3.265,
+            "mode": 1,
+            "speechiness": 0.0574,
+            "tempo": 123.229,
+            "valence": 0.513
+        }
+    },
+    {
+        "id": "10nyNJ6zNy2YVYLrcwLccB",
+        "name": "No Surprises",
+        "artists": [
+            {
+                "name": "Radiohead",
+                "id": "4Z8W4fKeB5YxbusRsdQVPb"
+            }
+        ],
+        "played_at": "2025-11-17T11:48:46.290Z",
+        "period": "manha",
+        "duration_ms": 229120,
+        "genres": [
+            "art rock",
+            "alternative rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.0577,
+            "danceability": 0.255,
+            "energy": 0.393,
+            "instrumentalness": 0.00361,
+            "key": 5,
+            "liveness": 0.113,
+            "loudness": -10.654,
+            "mode": 1,
+            "speechiness": 0.0278,
+            "tempo": 76.426,
+            "valence": 0.118
+        }
+    },
+    {
+        "id": "5Xak5fmy089t0FYmh3VJiY",
+        "name": "Black",
+        "artists": [
+            {
+                "name": "Pearl Jam",
+                "id": "43sZBwHjahUvgbx1WNIkIz"
+            }
+        ],
+        "played_at": "2025-11-17T11:44:48.848Z",
+        "period": "manha",
+        "duration_ms": 342653,
+        "genres": [
+            "grunge",
+            "rock",
+            "post-grunge"
+        ],
+        "audio_features": {
+            "acousticness": 0.323,
+            "danceability": 0.36,
+            "energy": 0.684,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.34,
+            "loudness": -6.457,
+            "mode": 0,
+            "speechiness": 0.0308,
+            "tempo": 77.15,
+            "valence": 0.2
+        }
+    },
+    {
+        "id": "60a0Rd6pjrkxjPbaKzXjfq",
+        "name": "In the End",
+        "artists": [
+            {
+                "name": "Linkin Park",
+                "id": "6XyY86QOPPrYVGvF9ch6wz"
+            }
+        ],
+        "played_at": "2025-11-17T11:41:49.907Z",
+        "period": "manha",
+        "duration_ms": 216880,
+        "genres": [
+            "nu metal",
+            "rap metal",
+            "rock",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00958,
+            "danceability": 0.556,
+            "energy": 0.864,
+            "instrumentalness": 0.0,
+            "key": 3,
+            "liveness": 0.209,
+            "loudness": -5.87,
+            "mode": 0,
+            "speechiness": 0.0584,
+            "tempo": 105.143,
+            "valence": 0.4
+        }
+    },
+    {
+        "id": "4e9eGQYsOiBcftrWXwsVco",
+        "name": "Aerials",
+        "artists": [
+            {
+                "name": "System Of A Down",
+                "id": "6XyY86QOPPrYVGvF9ch6wz"
+            }
+        ],
+        "played_at": "2025-11-17T11:41:48.619Z",
+        "period": "manha",
+        "duration_ms": 235053,
+        "genres": [
+            "nu metal",
+            "metal",
+            "alternative metal",
+            "rap metal",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.000915,
+            "danceability": 0.364,
+            "energy": 0.922,
+            "instrumentalness": 0.0346,
+            "key": 0,
+            "liveness": 0.0697,
+            "loudness": -4.217,
+            "mode": 0,
+            "speechiness": 0.0567,
+            "tempo": 79.342,
+            "valence": 0.227
+        }
+    },
+    {
+        "id": "2zYzyRzz6pRmhPzyfMEC8s",
+        "name": "Highway to Hell",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T11:34:59.621Z",
+        "period": "manha",
+        "duration_ms": 208400,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.061,
+            "danceability": 0.574,
+            "energy": 0.913,
+            "instrumentalness": 0.00158,
+            "key": 6,
+            "liveness": 0.156,
+            "loudness": -4.793,
+            "mode": 0,
+            "speechiness": 0.133,
+            "tempo": 115.728,
+            "valence": 0.423
+        }
+    },
+    {
+        "id": "70LcF31zb1H0PyJoS1Sx1r",
+        "name": "Creep",
+        "artists": [
+            {
+                "name": "Radiohead",
+                "id": "4Z8W4fKeB5YxbusRsdQVPb"
+            }
+        ],
+        "played_at": "2025-11-17T11:28:09.058Z",
+        "period": "manha",
+        "duration_ms": 238640,
+        "genres": [
+            "art rock",
+            "alternative rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.0097,
+            "danceability": 0.515,
+            "energy": 0.43,
+            "instrumentalness": 0.000133,
+            "key": 7,
+            "liveness": 0.129,
+            "loudness": -9.935,
+            "mode": 1,
+            "speechiness": 0.0372,
+            "tempo": 91.844,
+            "valence": 0.104
+        }
+    },
+    {
+        "id": "262uuzoehXjnAdbwUFas3P",
+        "name": "Masterpiece: Motion Picture Collection",
+        "artists": [
+            {
+                "name": "Motionless In White",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-17T11:13:56.120Z",
+        "period": "manha",
+        "duration_ms": 235636,
+        "genres": [
+            "metalcore",
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.465,
+            "danceability": 0.315,
+            "energy": 0.668,
+            "instrumentalness": 0.0,
+            "key": 10,
+            "liveness": 0.155,
+            "loudness": -7.36,
+            "mode": 0,
+            "speechiness": 0.0433,
+            "tempo": 82.472,
+            "valence": 0.369
+        }
+    },
+    {
+        "id": "0KiRc3f3OI9C7s0S1QjQNO",
+        "name": "Dystopia",
+        "artists": [
+            {
+                "name": "Megadeth",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-17T11:06:40.857Z",
+        "period": "manha",
+        "duration_ms": 299106,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {
+            "acousticness": 6.96e-05,
+            "danceability": 0.273,
+            "energy": 0.988,
+            "instrumentalness": 0.0115,
+            "key": 10,
+            "liveness": 0.0891,
+            "loudness": -2.934,
+            "mode": 0,
+            "speechiness": 0.471,
+            "tempo": 110.051,
+            "valence": 0.156
+        }
+    },
+    {
+        "id": "6DE9xk9eobfBux7yMLSfHW",
+        "name": "Trust",
+        "artists": [
+            {
+                "name": "Megadeth",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-19T22:20:46.239Z",
+        "period": "noite",
+        "duration_ms": 312333,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00126,
+            "danceability": 0.595,
+            "energy": 0.803,
+            "instrumentalness": 0.369,
+            "key": 5,
+            "liveness": 0.096,
+            "loudness": -4.293,
+            "mode": 1,
+            "speechiness": 0.0533,
+            "tempo": 132.125,
+            "valence": 0.375
+        }
+    },
+    {
+        "id": "2NImo2MajNai4CLk35wMut",
+        "name": "This Means War",
+        "artists": [
+            {
+                "name": "Avenged Sevenfold",
+                "id": "5eAWCfyUhZtHHtBdNk56l1"
+            }
+        ],
+        "played_at": "2025-11-19T22:08:53.298Z",
+        "period": "noite",
+        "duration_ms": 369293,
+        "genres": [
+            "metal",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000554,
+            "danceability": 0.614,
+            "energy": 0.914,
+            "instrumentalness": 1.16e-05,
+            "key": 7,
+            "liveness": 0.0371,
+            "loudness": -5.59,
+            "mode": 0,
+            "speechiness": 0.0324,
+            "tempo": 90.0,
+            "valence": 0.439
+        }
+    },
+    {
+        "id": "24JwIOnIXBD0nHW6jYv3DJ",
+        "name": "From Heaven To Hell",
+        "artists": [
+            {
+                "name": "The Gloom In The Corner",
+                "id": "4dJTtqdQ6GlgNr8TNkzh65"
+            }
+        ],
+        "played_at": "2025-11-19T21:57:23.763Z",
+        "period": "noite",
+        "duration_ms": 145106,
+        "genres": [
+            "metalcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00129,
+            "danceability": 0.344,
+            "energy": 0.92,
+            "instrumentalness": 1.69e-06,
+            "key": 1,
+            "liveness": 0.326,
+            "loudness": -5.634,
+            "mode": 0,
+            "speechiness": 0.126,
+            "tempo": 157.176,
+            "valence": 0.465
+        }
+    },
+    {
+        "id": "40gGeC397vLmz4eETZDSrG",
+        "name": "AfterLife",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-19T21:55:28.047Z",
+        "period": "noite",
+        "duration_ms": 243560,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.000635,
+            "danceability": 0.473,
+            "energy": 0.989,
+            "instrumentalness": 5.02e-06,
+            "key": 6,
+            "liveness": 0.334,
+            "loudness": -4.212,
+            "mode": 0,
+            "speechiness": 0.0598,
+            "tempo": 93.993,
+            "valence": 0.322
+        }
+    },
+    {
+        "id": "40gGeC397vLmz4eETZDSrG",
+        "name": "AfterLife",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-19T19:37:46.771Z",
+        "period": "tarde",
+        "duration_ms": 243560,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.000635,
+            "danceability": 0.473,
+            "energy": 0.989,
+            "instrumentalness": 5.02e-06,
+            "key": 6,
+            "liveness": 0.334,
+            "loudness": -4.212,
+            "mode": 0,
+            "speechiness": 0.0598,
+            "tempo": 93.993,
+            "valence": 0.322
+        }
+    },
+    {
+        "id": "3HYs3wvhafGbyoGtLspEzr",
+        "name": "Fade In / Fade Out",
+        "artists": [
+            {
+                "name": "NOTHING MORE",
+                "id": "0kD8IT1CzF7js2XKM9lLLa"
+            }
+        ],
+        "played_at": "2025-11-19T19:30:05.499Z",
+        "period": "tarde",
+        "duration_ms": 364906,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.00873,
+            "danceability": 0.397,
+            "energy": 0.805,
+            "instrumentalness": 2.64e-05,
+            "key": 4,
+            "liveness": 0.0868,
+            "loudness": -5.25,
+            "mode": 0,
+            "speechiness": 0.0418,
+            "tempo": 83.539,
+            "valence": 0.235
+        }
+    },
+    {
+        "id": "0NOh9M0tIGappRjE5oVaUc",
+        "name": "Legion of Monsters",
+        "artists": [
+            {
+                "name": "Disturbed",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-19T19:23:35.751Z",
+        "period": "tarde",
+        "duration_ms": 263640,
+        "genres": [
+            "metal",
+            "nu metal",
+            "alternative metal",
+            "rap metal",
+            "hard rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.000244,
+            "danceability": 0.604,
+            "energy": 0.988,
+            "instrumentalness": 4.29e-05,
+            "key": 5,
+            "liveness": 0.291,
+            "loudness": -2.361,
+            "mode": 0,
+            "speechiness": 0.0695,
+            "tempo": 128.04,
+            "valence": 0.683
+        }
+    },
+    {
+        "id": "3Q90tQQevxxirs4vcIcMkc",
+        "name": "All I Know",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-19T19:19:48.759Z",
+        "period": "tarde",
+        "duration_ms": 311876,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00771,
+            "danceability": 0.487,
+            "energy": 0.912,
+            "instrumentalness": 0.0,
+            "key": 2,
+            "liveness": 0.128,
+            "loudness": -5.213,
+            "mode": 0,
+            "speechiness": 0.0565,
+            "tempo": 155.958,
+            "valence": 0.325
+        }
+    },
+    {
+        "id": "2gscB6kDOmrv1P6qs2KXE3",
+        "name": "Wait and Bleed",
+        "artists": [
+            {
+                "name": "Slipknot",
+                "id": "5eAWCfyUhZtHHtBdNk56l1"
+            }
+        ],
+        "played_at": "2025-11-19T19:14:05.200Z",
+        "period": "tarde",
+        "duration_ms": 147840,
+        "genres": [
+            "nu metal",
+            "metal",
+            "alternative metal",
+            "rap metal",
+            "heavy metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00208,
+            "danceability": 0.382,
+            "energy": 0.996,
+            "instrumentalness": 0.0,
+            "key": 7,
+            "liveness": 0.417,
+            "loudness": -4.119,
+            "mode": 1,
+            "speechiness": 0.104,
+            "tempo": 93.345,
+            "valence": 0.327
+        }
+    },
+    {
+        "id": "60a0Rd6pjrkxjPbaKzXjfq",
+        "name": "In the End",
+        "artists": [
+            {
+                "name": "Linkin Park",
+                "id": "6XyY86QOPPrYVGvF9ch6wz"
+            }
+        ],
+        "played_at": "2025-11-19T19:11:35.256Z",
+        "period": "tarde",
+        "duration_ms": 216880,
+        "genres": [
+            "nu metal",
+            "rap metal",
+            "rock",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00958,
+            "danceability": 0.556,
+            "energy": 0.864,
+            "instrumentalness": 0.0,
+            "key": 3,
+            "liveness": 0.209,
+            "loudness": -5.87,
+            "mode": 0,
+            "speechiness": 0.0584,
+            "tempo": 105.143,
+            "valence": 0.4
+        }
+    },
+    {
+        "id": "2FzeIn4KQ2QquqpMeGLYbt",
+        "name": "Gatekeeper",
+        "artists": [
+            {
+                "name": "The Gloom In The Corner",
+                "id": "4dJTtqdQ6GlgNr8TNkzh65"
+            },
+            {
+                "name": "Ryan Kirby",
+                "id": "5c7kIPIxZYfBEVo087KF4h"
+            }
+        ],
+        "played_at": "2025-11-21T19:23:10.520Z",
+        "period": "tarde",
+        "duration_ms": 248013,
+        "genres": [
+            "metalcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000102,
+            "danceability": 0.334,
+            "energy": 0.951,
+            "instrumentalness": 2.7e-05,
+            "key": 10,
+            "liveness": 0.486,
+            "loudness": -5.168,
+            "mode": 0,
+            "speechiness": 0.175,
+            "tempo": 102.477,
+            "valence": 0.231
+        }
+    },
+    {
+        "id": "2L42uB1e5wuanTTPEWVe64",
+        "name": "Days Of Future Past",
+        "artists": [
+            {
+                "name": "Iron Maiden",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-21T16:34:58.716Z",
+        "period": "tarde",
+        "duration_ms": 243754,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.000576,
+            "danceability": 0.433,
+            "energy": 0.92,
+            "instrumentalness": 5.5e-05,
+            "key": 4,
+            "liveness": 0.123,
+            "loudness": -4.738,
+            "mode": 0,
+            "speechiness": 0.0409,
+            "tempo": 92.466,
+            "valence": 0.476
+        }
+    },
+    {
+        "id": "46xcK3IlceaiXFuzOaLysR",
+        "name": "spit the bone",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T16:30:58.852Z",
+        "period": "tarde",
+        "duration_ms": 212479,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 3.77e-05,
+            "danceability": 0.323,
+            "energy": 0.85,
+            "instrumentalness": 0.00303,
+            "key": 1,
+            "liveness": 0.128,
+            "loudness": -3.273,
+            "mode": 1,
+            "speechiness": 0.112,
+            "tempo": 124.597,
+            "valence": 0.361
+        }
+    },
+    {
+        "id": "3pKsUMqpVr4ZJ13Mm91Xig",
+        "name": "Down for Life",
+        "artists": [
+            {
+                "name": "Testament",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-21T16:27:42.529Z",
+        "period": "tarde",
+        "duration_ms": 203680,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "speed metal",
+            "groove metal",
+            "heavy metal"
+        ],
+        "audio_features": {
+            "acousticness": 5.4e-06,
+            "danceability": 0.344,
+            "energy": 0.955,
+            "instrumentalness": 0.111,
+            "key": 1,
+            "liveness": 0.0665,
+            "loudness": -10.614,
+            "mode": 1,
+            "speechiness": 0.0444,
+            "tempo": 111.671,
+            "valence": 0.352
+        }
+    },
+    {
+        "id": "6A3d5JdnSmW7EVmil842LP",
+        "name": "I'm Not Okay",
+        "artists": [
+            {
+                "name": "Citizen Soldier",
+                "id": "7fM0h2CG7zKqKc0jEa1b4R"
+            }
+        ],
+        "played_at": "2025-11-21T16:24:05.312Z",
+        "period": "tarde",
+        "duration_ms": 182686,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.203,
+            "danceability": 0.499,
+            "energy": 0.667,
+            "instrumentalness": 0.0,
+            "key": 1,
+            "liveness": 0.195,
+            "loudness": -7.118,
+            "mode": 1,
+            "speechiness": 0.0392,
+            "tempo": 133.958,
+            "valence": 0.427
+        }
+    },
+    {
+        "id": "5RBWMYMSe6ihNb0hC8ro8v",
+        "name": "Killing Me Slowly",
+        "artists": [
+            {
+                "name": "Bad Wolves",
+                "id": "0eI3X5rAzHRZVe5FPk4MN1"
+            }
+        ],
+        "played_at": "2025-11-21T16:18:29.142Z",
+        "period": "tarde",
+        "duration_ms": 237065,
+        "genres": [
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000727,
+            "danceability": 0.332,
+            "energy": 0.889,
+            "instrumentalness": 2.43e-06,
+            "key": 1,
+            "liveness": 0.204,
+            "loudness": -4.176,
+            "mode": 0,
+            "speechiness": 0.0772,
+            "tempo": 137.901,
+            "valence": 0.265
+        }
+    },
+    {
+        "id": "4xDwCYhobDehSBGUmd5H6Y",
+        "name": "FEEL NOTHING",
+        "artists": [
+            {
+                "name": "The Plot In You",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T16:14:58.795Z",
+        "period": "tarde",
+        "duration_ms": 216826,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00353,
+            "danceability": 0.448,
+            "energy": 0.825,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.108,
+            "loudness": -5.307,
+            "mode": 0,
+            "speechiness": 0.0621,
+            "tempo": 144.17,
+            "valence": 0.226
+        }
+    },
+    {
+        "id": "6XcoiOYiNbIxzpt8WRxq8Z",
+        "name": "Du hast",
+        "artists": [
+            {
+                "name": "Rammstein",
+                "id": "5eAWCfyUhZtHHtBdNk56l1"
+            }
+        ],
+        "played_at": "2025-11-21T16:10:58.884Z",
+        "period": "tarde",
+        "duration_ms": 235600,
+        "genres": [
+            "industrial metal",
+            "metal",
+            "industrial rock",
+            "industrial"
+        ],
+        "audio_features": {
+            "acousticness": 0.00171,
+            "danceability": 0.642,
+            "energy": 0.899,
+            "instrumentalness": 0.135,
+            "key": 9,
+            "liveness": 0.326,
+            "loudness": -6.92,
+            "mode": 0,
+            "speechiness": 0.0381,
+            "tempo": 125.115,
+            "valence": 0.726
+        }
+    },
+    {
+        "id": "5TAUiU8RxlKGLm8VeJlCcr",
+        "name": "Burn",
+        "artists": [
+            {
+                "name": "ENMY",
+                "id": "0DJJrg8eUagEWZXFgwKJfM"
+            }
+        ],
+        "played_at": "2025-11-21T16:06:59.510Z",
+        "period": "tarde",
+        "duration_ms": 177600,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00234,
+            "danceability": 0.456,
+            "energy": 0.839,
+            "instrumentalness": 0.0,
+            "key": 11,
+            "liveness": 0.164,
+            "loudness": -4.817,
+            "mode": 0,
+            "speechiness": 0.0412,
+            "tempo": 87.507,
+            "valence": 0.427
+        }
+    },
+    {
+        "id": "1ezejto4dwwkESru7ILfLs",
+        "name": "Help",
+        "artists": [
+            {
+                "name": "Papa Roach",
+                "id": "2xiIXseIJcq3nG7C8fHeBj"
+            }
+        ],
+        "played_at": "2025-11-21T16:03:59.289Z",
+        "period": "tarde",
+        "duration_ms": 214797,
+        "genres": [
+            "nu metal",
+            "rap metal",
+            "alternative metal",
+            "rap rock",
+            "rock"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "2DtPEKs3Pj7E06EoWW4vw8",
+        "name": "Carnival of Rust",
+        "artists": [
+            {
+                "name": "Poets of the Fall",
+                "id": "4BMtxSIHPpG1WM2TbvNjiR"
+            }
+        ],
+        "played_at": "2025-11-21T16:00:28.844Z",
+        "period": "tarde",
+        "duration_ms": 262946,
+        "genres": [
+            "finnish rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.225,
+            "danceability": 0.492,
+            "energy": 0.59,
+            "instrumentalness": 2.79e-05,
+            "key": 5,
+            "liveness": 0.0973,
+            "loudness": -4.593,
+            "mode": 0,
+            "speechiness": 0.0239,
+            "tempo": 91.018,
+            "valence": 0.124
+        }
+    },
+    {
+        "id": "6RksBSj5fFtPkUnL2EE0oe",
+        "name": "Darkness Settles In",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-21T15:55:58.782Z",
+        "period": "tarde",
+        "duration_ms": 281803,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "6nu19m6mmmTgVGy7SMJE4W",
+        "name": "Karma",
+        "artists": [
+            {
+                "name": "Letdown.",
+                "id": "2rP19mjQlqtCScJ3zqLUb1"
+            }
+        ],
+        "played_at": "2025-11-21T15:49:58.577Z",
+        "period": "tarde",
+        "duration_ms": 209347,
+        "genres": [],
+        "audio_features": {
+            "acousticness": 0.0659,
+            "danceability": 0.602,
+            "energy": 0.662,
+            "instrumentalness": 0.0,
+            "key": 6,
+            "liveness": 0.0821,
+            "loudness": -5.412,
+            "mode": 0,
+            "speechiness": 0.0419,
+            "tempo": 139.998,
+            "valence": 0.5
+        }
+    },
+    {
+        "id": "08mG3Y1vljYA6bvDt4Wqkj",
+        "name": "Back In Black",
+        "artists": [
+            {
+                "name": "AC/DC",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-21T15:46:29.705Z",
+        "period": "tarde",
+        "duration_ms": 256000,
+        "genres": [
+            "rock",
+            "hard rock",
+            "classic rock",
+            "rock and roll"
+        ],
+        "audio_features": {
+            "acousticness": 0.011,
+            "danceability": 0.31,
+            "energy": 0.7,
+            "instrumentalness": 0.00965,
+            "key": 9,
+            "liveness": 0.0828,
+            "loudness": -5.678,
+            "mode": 1,
+            "speechiness": 0.047,
+            "tempo": 188.386,
+            "valence": 0.763
+        }
+    },
+    {
+        "id": "4YsgFGkP1KeSFDWfZqVioX",
+        "name": "Dance of Death - 2015 Remaster",
+        "artists": [
+            {
+                "name": "Iron Maiden",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-21T15:41:58.925Z",
+        "period": "tarde",
+        "duration_ms": 516426,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.0466,
+            "danceability": 0.311,
+            "energy": 0.876,
+            "instrumentalness": 0.00442,
+            "key": 4,
+            "liveness": 0.134,
+            "loudness": -5.115,
+            "mode": 0,
+            "speechiness": 0.0936,
+            "tempo": 124.584,
+            "valence": 0.296
+        }
+    },
+    {
+        "id": "4Rs2N7ewIjanXUNYtMKK3j",
+        "name": "Nobody",
+        "artists": [
+            {
+                "name": "Avenged Sevenfold",
+                "id": "5eAWCfyUhZtHHtBdNk56l1"
+            }
+        ],
+        "played_at": "2025-11-21T15:33:32.292Z",
+        "period": "tarde",
+        "duration_ms": 353986,
+        "genres": [
+            "metal",
+            "alternative metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.000908,
+            "danceability": 0.353,
+            "energy": 0.677,
+            "instrumentalness": 2.91e-06,
+            "key": 7,
+            "liveness": 0.276,
+            "loudness": -8.159,
+            "mode": 1,
+            "speechiness": 0.041,
+            "tempo": 73.762,
+            "valence": 0.222
+        }
+    },
+    {
+        "id": "0xNpAFkbVwzMB6CHuRfFx8",
+        "name": "Kingdom Of Cards",
+        "artists": [
+            {
+                "name": "Bad Omens",
+                "id": "3Ri4H12KFyu98LMjSoij5V"
+            }
+        ],
+        "played_at": "2025-11-21T15:23:28.836Z",
+        "period": "tarde",
+        "duration_ms": 261600,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "58pvyQgYmrmdm5drveStro",
+        "name": "when we were young - Live at Alexandra Palace",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T15:15:59.102Z",
+        "period": "tarde",
+        "duration_ms": 226080,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "3yC1soClolbb2jFH7XIPqd",
+        "name": "Everything Ends",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T15:15:00.857Z",
+        "period": "tarde",
+        "duration_ms": 220000,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000401,
+            "danceability": 0.549,
+            "energy": 0.89,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.296,
+            "loudness": -4.439,
+            "mode": 0,
+            "speechiness": 0.0623,
+            "tempo": 99.975,
+            "valence": 0.431
+        }
+    },
+    {
+        "id": "04yjYHGB3aoyS3q7D7LiKy",
+        "name": "Blackhole",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T15:05:36.173Z",
+        "period": "tarde",
+        "duration_ms": 200800,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 1.83e-05,
+            "danceability": 0.452,
+            "energy": 0.985,
+            "instrumentalness": 0.00608,
+            "key": 1,
+            "liveness": 0.334,
+            "loudness": -2.846,
+            "mode": 1,
+            "speechiness": 0.203,
+            "tempo": 160.033,
+            "valence": 0.38
+        }
+    },
+    {
+        "id": "58pvyQgYmrmdm5drveStro",
+        "name": "when we were young - Live at Alexandra Palace",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T15:05:36.109Z",
+        "period": "tarde",
+        "duration_ms": 226080,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "5c3Nd8XUPfsO8MLUM1oa7O",
+        "name": "Whiplash",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T15:02:06.228Z",
+        "period": "tarde",
+        "duration_ms": 226166,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 6.11e-05,
+            "danceability": 0.503,
+            "energy": 0.947,
+            "instrumentalness": 0.00222,
+            "key": 8,
+            "liveness": 0.898,
+            "loudness": -3.189,
+            "mode": 0,
+            "speechiness": 0.153,
+            "tempo": 95.038,
+            "valence": 0.424
+        }
+    },
+    {
+        "id": "6Fru9ck2yZQpyLHxSfmasq",
+        "name": "Elegy",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T14:58:06.235Z",
+        "period": "manha",
+        "duration_ms": 215566,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000698,
+            "danceability": 0.567,
+            "energy": 0.945,
+            "instrumentalness": 5.09e-05,
+            "key": 3,
+            "liveness": 0.128,
+            "loudness": -4.265,
+            "mode": 0,
+            "speechiness": 0.0781,
+            "tempo": 125.005,
+            "valence": 0.417
+        }
+    },
+    {
+        "id": "58pvyQgYmrmdm5drveStro",
+        "name": "when we were young - Live at Alexandra Palace",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-21T14:54:36.198Z",
+        "period": "manha",
+        "duration_ms": 226080,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "6eAYHvfW8dFwsbJEypRwX7",
+        "name": "KINTSUGI",
+        "artists": [
+            {
+                "name": "ZéVitor",
+                "id": "1WNEynd3mjWx1DZByqbLq4"
+            },
+            {
+                "name": "Antía Muíño",
+                "id": "0ecHgq56xOnMWAfLwvyFV1"
+            }
+        ],
+        "played_at": "2025-11-21T14:46:21.173Z",
+        "period": "manha",
+        "duration_ms": 257521,
+        "genres": [
+            "nova mpb"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "6DE9xk9eobfBux7yMLSfHW",
+        "name": "Trust",
+        "artists": [
+            {
+                "name": "Megadeth",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-21T13:18:21.045Z",
+        "period": "manha",
+        "duration_ms": 312333,
+        "genres": [
+            "thrash metal",
+            "metal",
+            "heavy metal",
+            "speed metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00126,
+            "danceability": 0.595,
+            "energy": 0.803,
+            "instrumentalness": 0.369,
+            "key": 5,
+            "liveness": 0.096,
+            "loudness": -4.293,
+            "mode": 1,
+            "speechiness": 0.0533,
+            "tempo": 132.125,
+            "valence": 0.375
+        }
+    },
+    {
+        "id": "20sXcaJkWP0DdzA58Colw3",
+        "name": "The Writing on the Wall",
+        "artists": [
+            {
+                "name": "Iron Maiden",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-23T18:55:48.035Z",
+        "period": "tarde",
+        "duration_ms": 373898,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00158,
+            "danceability": 0.402,
+            "energy": 0.912,
+            "instrumentalness": 0.000179,
+            "key": 2,
+            "liveness": 0.0923,
+            "loudness": -5.447,
+            "mode": 0,
+            "speechiness": 0.0442,
+            "tempo": 90.045,
+            "valence": 0.566
+        }
+    },
+    {
+        "id": "1HM7Vp84E4SMzdrZONg6bH",
+        "name": "Wasted Years - 2015 Remaster",
+        "artists": [
+            {
+                "name": "Iron Maiden",
+                "id": "2ye2Wgw4gimLv2eAKyk1NB"
+            }
+        ],
+        "played_at": "2025-11-23T16:47:13.229Z",
+        "period": "tarde",
+        "duration_ms": 309640,
+        "genres": [
+            "heavy metal",
+            "metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.0263,
+            "danceability": 0.314,
+            "energy": 0.959,
+            "instrumentalness": 0.000148,
+            "key": 4,
+            "liveness": 0.161,
+            "loudness": -4.657,
+            "mode": 0,
+            "speechiness": 0.0908,
+            "tempo": 154.221,
+            "valence": 0.492
+        }
+    },
+    {
+        "id": "7wyK7q4LROqh8nW2XUVKaD",
+        "name": "Memento Mori",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "1Ffb6ejR6Fe5IamqA5oRUF"
+            }
+        ],
+        "played_at": "2025-11-23T15:53:41.195Z",
+        "period": "tarde",
+        "duration_ms": 492781,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 4.42e-05,
+            "danceability": 0.181,
+            "energy": 0.795,
+            "instrumentalness": 0.00142,
+            "key": 1,
+            "liveness": 0.0792,
+            "loudness": -6.403,
+            "mode": 1,
+            "speechiness": 0.0611,
+            "tempo": 94.768,
+            "valence": 0.14
+        }
+    },
+    {
+        "id": "4nRyBgsqXEP2oPfzaMeZr7",
+        "name": "Once",
+        "artists": [
+            {
+                "name": "Pearl Jam",
+                "id": "43sZBwHjahUvgbx1WNIkIz"
+            }
+        ],
+        "played_at": "2025-11-23T13:39:56.207Z",
+        "period": "manha",
+        "duration_ms": 231368,
+        "genres": [
+            "grunge",
+            "rock",
+            "post-grunge"
+        ],
+        "audio_features": {
+            "acousticness": 0.00535,
+            "danceability": 0.413,
+            "energy": 0.885,
+            "instrumentalness": 1.97e-06,
+            "key": 2,
+            "liveness": 0.166,
+            "loudness": -7.695,
+            "mode": 0,
+            "speechiness": 0.0777,
+            "tempo": 113.807,
+            "valence": 0.211
+        }
+    },
+    {
+        "id": "5bINaNAghUCg4uHIsuDgjG",
+        "name": "Hear Me Now",
+        "artists": [
+            {
+                "name": "Bad Wolves",
+                "id": "0eI3X5rAzHRZVe5FPk4MN1"
+            },
+            {
+                "name": "DIAMANTE",
+                "id": "6jMXENspOIBHOTQNQDTxsW"
+            }
+        ],
+        "played_at": "2025-11-23T13:35:57.289Z",
+        "period": "manha",
+        "duration_ms": 219760,
+        "genres": [
+            "metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.0033,
+            "danceability": 0.352,
+            "energy": 0.856,
+            "instrumentalness": 0.0,
+            "key": 9,
+            "liveness": 0.144,
+            "loudness": -4.734,
+            "mode": 0,
+            "speechiness": 0.0759,
+            "tempo": 160.961,
+            "valence": 0.272
+        }
+    },
+    {
+        "id": "3ZffCQKLFLUvYM59XKLbVm",
+        "name": "Wake Me up When September Ends",
+        "artists": [
+            {
+                "name": "Green Day",
+                "id": "6XyY86QOPPrYVGvF9ch6wz"
+            }
+        ],
+        "played_at": "2025-11-23T13:32:26.132Z",
+        "period": "manha",
+        "duration_ms": 285653,
+        "genres": [
+            "punk",
+            "pop punk"
+        ],
+        "audio_features": {
+            "acousticness": 0.023,
+            "danceability": 0.546,
+            "energy": 0.814,
+            "instrumentalness": 0.0,
+            "key": 7,
+            "liveness": 0.0972,
+            "loudness": -5.146,
+            "mode": 1,
+            "speechiness": 0.0314,
+            "tempo": 104.98,
+            "valence": 0.146
+        }
+    },
+    {
+        "id": "61nJplehv0WVUKMQX0pd8O",
+        "name": "Fly On the Wall",
+        "artists": [
+            {
+                "name": "Thousand Foot Krutch",
+                "id": "49bzE5vRBRIota4qeHtQM8"
+            }
+        ],
+        "played_at": "2025-11-23T13:27:33.814Z",
+        "period": "manha",
+        "duration_ms": 242772,
+        "genres": [
+            "christian rock",
+            "christian alternative rock",
+            "rap metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00235,
+            "danceability": 0.61,
+            "energy": 0.663,
+            "instrumentalness": 0.0,
+            "key": 4,
+            "liveness": 0.269,
+            "loudness": -5.871,
+            "mode": 0,
+            "speechiness": 0.0322,
+            "tempo": 120.027,
+            "valence": 0.33
+        }
+    },
+    {
+        "id": "30EiUbCndeLaUTj7SEL966",
+        "name": "By The Sound",
+        "artists": [
+            {
+                "name": "Caskets",
+                "id": "3Ri4H12KFyu98LMjSoij5V"
+            }
+        ],
+        "played_at": "2025-11-23T13:23:26.310Z",
+        "period": "manha",
+        "duration_ms": 222361,
+        "genres": [
+            "metalcore",
+            "post-hardcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00235,
+            "danceability": 0.387,
+            "energy": 0.844,
+            "instrumentalness": 0.0,
+            "key": 6,
+            "liveness": 0.157,
+            "loudness": -5.499,
+            "mode": 1,
+            "speechiness": 0.0531,
+            "tempo": 139.152,
+            "valence": 0.392
+        }
+    },
+    {
+        "id": "5viZ8CLipufc1Q1NXpMRNN",
+        "name": "AmEN! (feat. Lil Uzi Vert and Daryl Palumbo of Glassjaw)",
+        "artists": [
+            {
+                "name": "Bring Me The Horizon",
+                "id": "2CmaKO2zEGJ1NWpS1yfVGz"
+            },
+            {
+                "name": "Lil Uzi Vert",
+                "id": "15UsOTVnJzReFVN1VCnxy4"
+            },
+            {
+                "name": "Daryl Palumbo",
+                "id": "6GcRo52zMhZXYOsEkMyMrX"
+            },
+            {
+                "name": "Glassjaw",
+                "id": "0Uj2hge2fxypJ7f4ik6lpr"
+            }
+        ],
+        "played_at": "2025-11-23T13:19:56.546Z",
+        "period": "manha",
+        "duration_ms": 189552,
+        "genres": [
+            "metalcore",
+            "emo",
+            "screamo",
+            "rock",
+            "post-hardcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000231,
+            "danceability": 0.467,
+            "energy": 0.935,
+            "instrumentalness": 0.0,
+            "key": 11,
+            "liveness": 0.405,
+            "loudness": -3.103,
+            "mode": 1,
+            "speechiness": 0.125,
+            "tempo": 105.101,
+            "valence": 0.294
+        }
+    },
+    {
+        "id": "3duzgFvtV4bYIpTLsPE1MW",
+        "name": "Diggin' My Own Grave",
+        "artists": [
+            {
+                "name": "Five Finger Death Punch",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-23T13:16:26.776Z",
+        "period": "manha",
+        "duration_ms": 227238,
+        "genres": [
+            "metal",
+            "groove metal",
+            "heavy metal",
+            "hard rock",
+            "rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00536,
+            "danceability": 0.479,
+            "energy": 0.94,
+            "instrumentalness": 0.0,
+            "key": 11,
+            "liveness": 0.0854,
+            "loudness": -5.746,
+            "mode": 0,
+            "speechiness": 0.0663,
+            "tempo": 155.966,
+            "valence": 0.315
+        }
+    },
+    {
+        "id": "1BrgjqSg9du0lj3TUMLluL",
+        "name": "To Hell and Back",
+        "artists": [
+            {
+                "name": "Sabaton",
+                "id": "2pH3wEn4eYlMMIIQyKPbVR"
+            }
+        ],
+        "played_at": "2025-11-23T13:12:56.476Z",
+        "period": "manha",
+        "duration_ms": 206546,
+        "genres": [
+            "power metal",
+            "metal",
+            "heavy metal",
+            "symphonic metal",
+            "folk metal"
+        ],
+        "audio_features": {
+            "acousticness": 0.00318,
+            "danceability": 0.536,
+            "energy": 0.849,
+            "instrumentalness": 0.00197,
+            "key": 0,
+            "liveness": 0.104,
+            "loudness": -4.702,
+            "mode": 1,
+            "speechiness": 0.0616,
+            "tempo": 127.002,
+            "valence": 0.305
+        }
+    },
+    {
+        "id": "4y7rZ7vzfEqsgd591u8qXm",
+        "name": "You're Mine",
+        "artists": [
+            {
+                "name": "Disturbed",
+                "id": "05fG473iIaoy82BF1aGhL8"
+            }
+        ],
+        "played_at": "2025-11-23T13:09:26.399Z",
+        "period": "manha",
+        "duration_ms": 295720,
+        "genres": [
+            "metal",
+            "nu metal",
+            "alternative metal",
+            "rap metal",
+            "hard rock"
+        ],
+        "audio_features": {
+            "acousticness": 0.00121,
+            "danceability": 0.352,
+            "energy": 0.955,
+            "instrumentalness": 0.0,
+            "key": 1,
+            "liveness": 0.139,
+            "loudness": -3.344,
+            "mode": 1,
+            "speechiness": 0.275,
+            "tempo": 196.064,
+            "valence": 0.215
+        }
+    },
+    {
+        "id": "1TPdMmb92BoWvDFQlCuVl0",
+        "name": "Dying To Love",
+        "artists": [
+            {
+                "name": "Bad Omens",
+                "id": "3Ri4H12KFyu98LMjSoij5V"
+            }
+        ],
+        "played_at": "2025-11-23T12:59:30.063Z",
+        "period": "manha",
+        "duration_ms": 256965,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00112,
+            "danceability": 0.462,
+            "energy": 0.842,
+            "instrumentalness": 0.00126,
+            "key": 5,
+            "liveness": 0.127,
+            "loudness": -3.765,
+            "mode": 0,
+            "speechiness": 0.0465,
+            "tempo": 144.987,
+            "valence": 0.45
+        }
+    },
+    {
+        "id": "2aJiuq7UOcMHGtMub7uay3",
+        "name": "Left For Good",
+        "artists": [
+            {
+                "name": "Bad Omens",
+                "id": "3Ri4H12KFyu98LMjSoij5V"
+            }
+        ],
+        "played_at": "2025-11-23T12:55:03.983Z",
+        "period": "manha",
+        "duration_ms": 278336,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "5ofoB8PFmocBXFBEWVb6Vz",
+        "name": "Animals",
+        "artists": [
+            {
+                "name": "Architects",
+                "id": "3ZztVuWxHzNpl0THurTFCv"
+            }
+        ],
+        "played_at": "2025-11-24T18:39:22.187Z",
+        "period": "tarde",
+        "duration_ms": 244364,
+        "genres": [
+            "metalcore",
+            "djent",
+            "metal",
+            "mathcore",
+            "post-hardcore",
+            "deathcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.000123,
+            "danceability": 0.532,
+            "energy": 0.759,
+            "instrumentalness": 0.02,
+            "key": 1,
+            "liveness": 0.073,
+            "loudness": -3.842,
+            "mode": 0,
+            "speechiness": 0.0319,
+            "tempo": 95.01,
+            "valence": 0.293
+        }
+    },
+    {
+        "id": "2ciYYljvXw3vJdWi6hkEfS",
+        "name": "Divide",
+        "artists": [
+            {
+                "name": "The Plot In You",
+                "id": "1cJ5tVoeAEFcZBAwSZ0CtF"
+            }
+        ],
+        "played_at": "2025-11-24T18:31:17.108Z",
+        "period": "tarde",
+        "duration_ms": 208834,
+        "genres": [
+            "metalcore"
+        ],
+        "audio_features": {
+            "acousticness": 0.00034,
+            "danceability": 0.45,
+            "energy": 0.971,
+            "instrumentalness": 0.000555,
+            "key": 1,
+            "liveness": 0.317,
+            "loudness": -3.892,
+            "mode": 1,
+            "speechiness": 0.32,
+            "tempo": 150.0,
+            "valence": 0.488
+        }
+    },
+    {
+        "id": "7dx3mDmMQNF4HvDihTfncq",
+        "name": "Into the Earth",
+        "artists": [
+            {
+                "name": "Lorna Shore",
+                "id": "6vXYoy8ouRVib302zxaxFF"
+            }
+        ],
+        "played_at": "2025-11-24T18:26:00.718Z",
+        "period": "tarde",
+        "duration_ms": 312000,
+        "genres": [
+            "deathcore",
+            "death metal",
+            "metal",
+            "metalcore"
+        ],
+        "audio_features": {
+            "acousticness": 2.37e-05,
+            "danceability": 0.359,
+            "energy": 0.828,
+            "instrumentalness": 0.0312,
+            "key": 3,
+            "liveness": 0.115,
+            "loudness": -3.173,
+            "mode": 1,
+            "speechiness": 0.0787,
+            "tempo": 144.984,
+            "valence": 0.288
+        }
+    },
+    {
+        "id": "5XDlSzqOSXRjdx3YiWmXd7",
+        "name": "Tide Of Changes - Part II",
+        "artists": [
+            {
+                "name": "ANGRA",
+                "id": "7IAXZaLTb6nkJr8RmVPn5y"
+            },
+            {
+                "name": "Vanessa Moreno",
+                "id": "3E4sXUXWL4yK5adNYER3a4"
+            }
+        ],
+        "played_at": "2025-11-24T18:20:45.207Z",
+        "period": "tarde",
+        "duration_ms": 337651,
+        "genres": [
+            "power metal",
+            "symphonic metal",
+            "progressive metal",
+            "speed metal",
+            "metal",
+            "heavy metal"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "2yZpEk6HJqfYGzv7jloh1v",
+        "name": "dusk",
+        "artists": [
+            {
+                "name": "Tibeauthetraveler",
+                "id": "1csp9v9FfSxU0LcBtfWFCb"
+            }
+        ],
+        "played_at": "2025-11-24T15:57:05.290Z",
+        "period": "tarde",
+        "duration_ms": 133017,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.958,
+            "danceability": 0.417,
+            "energy": 0.0516,
+            "instrumentalness": 0.962,
+            "key": 0,
+            "liveness": 0.0845,
+            "loudness": -26.919,
+            "mode": 1,
+            "speechiness": 0.0345,
+            "tempo": 118.048,
+            "valence": 0.0302
+        }
+    },
+    {
+        "id": "7GlwBfmVgELrxFaUCi1TJC",
+        "name": "Nocturnal",
+        "artists": [
+            {
+                "name": "steezy prime",
+                "id": "4ApyJoQGYHAcMtJEvK5tRx"
+            },
+            {
+                "name": "Just Steezy Things",
+                "id": "1WGInLKTtABkRppFt2637E"
+            }
+        ],
+        "played_at": "2025-11-24T14:54:54.776Z",
+        "period": "manha",
+        "duration_ms": 147692,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.774,
+            "danceability": 0.591,
+            "energy": 0.199,
+            "instrumentalness": 0.661,
+            "key": 0,
+            "liveness": 0.149,
+            "loudness": -16.958,
+            "mode": 1,
+            "speechiness": 0.0506,
+            "tempo": 130.013,
+            "valence": 0.0398
+        }
+    },
+    {
+        "id": "7D6OmdOdcGsWcnoSK7JqGi",
+        "name": "Zoned Out",
+        "artists": [
+            {
+                "name": "Late Night Tones",
+                "id": "52wkMMF7s4aXTW4WYKvKmC"
+            },
+            {
+                "name": "Blocktane",
+                "id": "2DL1LxN8dHBG1tI3Q3TlK7"
+            }
+        ],
+        "played_at": "2025-11-24T14:52:26.755Z",
+        "period": "manha",
+        "duration_ms": 156923,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.944,
+            "danceability": 0.579,
+            "energy": 0.0677,
+            "instrumentalness": 0.903,
+            "key": 6,
+            "liveness": 0.101,
+            "loudness": -18.368,
+            "mode": 0,
+            "speechiness": 0.0331,
+            "tempo": 104.069,
+            "valence": 0.214
+        }
+    },
+    {
+        "id": "17xMhg3TcCle2yW9yAApb2",
+        "name": "Full moon",
+        "artists": [
+            {
+                "name": "Julián Aponte",
+                "id": "0CbnFagNOhGkRNpQnHS0z7"
+            },
+            {
+                "name": "LUQĘT",
+                "id": "2ZSBQcpkzOiygKAT0uRmaH"
+            }
+        ],
+        "played_at": "2025-11-24T14:49:48.567Z",
+        "period": "manha",
+        "duration_ms": 157200,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.979,
+            "danceability": 0.431,
+            "energy": 0.0921,
+            "instrumentalness": 0.885,
+            "key": 8,
+            "liveness": 0.0934,
+            "loudness": -22.566,
+            "mode": 1,
+            "speechiness": 0.0321,
+            "tempo": 99.975,
+            "valence": 0.0372
+        }
+    },
+    {
+        "id": "3PPNUGloaTkhQbhFLazZHO",
+        "name": "Compass",
+        "artists": [
+            {
+                "name": "Bcalm",
+                "id": "7M4y7qvcYja7RcXNCGrjeP"
+            },
+            {
+                "name": "Hendy",
+                "id": "6McvQxkxDcQzLzRdDDhbMd"
+            }
+        ],
+        "played_at": "2025-11-24T14:47:11.107Z",
+        "period": "manha",
+        "duration_ms": 131764,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.978,
+            "danceability": 0.353,
+            "energy": 0.0365,
+            "instrumentalness": 0.912,
+            "key": 10,
+            "liveness": 0.123,
+            "loudness": -27.379,
+            "mode": 0,
+            "speechiness": 0.0324,
+            "tempo": 65.185,
+            "valence": 0.0389
+        }
+    },
+    {
+        "id": "2agg7FnNeWgKbSwH4IvYWW",
+        "name": "Delusions",
+        "artists": [
+            {
+                "name": "eugenio izzi",
+                "id": "0vpi2tMaHCn6YHS6L7qgoe"
+            },
+            {
+                "name": "Kanisan",
+                "id": "0Q6S7QIOyuvDYzbhpvM5FO"
+            }
+        ],
+        "played_at": "2025-11-24T14:44:58.945Z",
+        "period": "manha",
+        "duration_ms": 178285,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.879,
+            "danceability": 0.571,
+            "energy": 0.169,
+            "instrumentalness": 0.907,
+            "key": 7,
+            "liveness": 0.111,
+            "loudness": -14.997,
+            "mode": 1,
+            "speechiness": 0.0329,
+            "tempo": 69.923,
+            "valence": 0.0461
+        }
+    },
+    {
+        "id": "3MvWSjF6ZXVRkUY2aoo69E",
+        "name": "driftwood",
+        "artists": [
+            {
+                "name": "Theo Aabel",
+                "id": "6yxMxVw1MRLoB9EJWO5XVe"
+            },
+            {
+                "name": "after noon",
+                "id": "23ZyvK3IS7xXY1COP8KiRW"
+            }
+        ],
+        "played_at": "2025-11-24T14:41:59.449Z",
+        "period": "manha",
+        "duration_ms": 143571,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "3vRh9woUzllB0n9D0QrVgM",
+        "name": "always outside",
+        "artists": [
+            {
+                "name": "fnonose",
+                "id": "74yvhBPUU5nloVsshHE95q"
+            },
+            {
+                "name": "Laffey",
+                "id": "7LWdcPFBFcRaamGjIJbPV7"
+            }
+        ],
+        "played_at": "2025-11-24T14:39:39.265Z",
+        "period": "manha",
+        "duration_ms": 169655,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.981,
+            "danceability": 0.702,
+            "energy": 0.0766,
+            "instrumentalness": 0.895,
+            "key": 0,
+            "liveness": 0.108,
+            "loudness": -16.897,
+            "mode": 0,
+            "speechiness": 0.0335,
+            "tempo": 115.988,
+            "valence": 0.152
+        }
+    },
+    {
+        "id": "7cMvo3qRxoIC4WjfbBJXA3",
+        "name": "Under the Moonlight",
+        "artists": [
+            {
+                "name": "Pierson Booth",
+                "id": "45BqLp2kWLyeljj3x0WBER"
+            },
+            {
+                "name": "Twindex",
+                "id": "7aaoS1lVqJrRhZ4UvWqsm0"
+            },
+            {
+                "name": "Late Night Tones",
+                "id": "52wkMMF7s4aXTW4WYKvKmC"
+            }
+        ],
+        "played_at": "2025-11-24T14:36:45.148Z",
+        "period": "manha",
+        "duration_ms": 172000,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.956,
+            "danceability": 0.633,
+            "energy": 0.0697,
+            "instrumentalness": 0.905,
+            "key": 9,
+            "liveness": 0.0967,
+            "loudness": -20.444,
+            "mode": 1,
+            "speechiness": 0.0349,
+            "tempo": 115.985,
+            "valence": 0.0734
+        }
+    },
+    {
+        "id": "3r9RRzGuOf1t5ak9J4bDbF",
+        "name": "Celestial Silence",
+        "artists": [
+            {
+                "name": "Gerardo Millán",
+                "id": "3Te1e4bESVFb1KcrMSmvhC"
+            }
+        ],
+        "played_at": "2025-11-24T14:33:52.884Z",
+        "period": "manha",
+        "duration_ms": 135000,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.956,
+            "danceability": 0.563,
+            "energy": 0.0503,
+            "instrumentalness": 0.843,
+            "key": 2,
+            "liveness": 0.0845,
+            "loudness": -22.358,
+            "mode": 1,
+            "speechiness": 0.0482,
+            "tempo": 63.866,
+            "valence": 0.133
+        }
+    },
+    {
+        "id": "1gjxqlZH5IufAl2mJIR0FW",
+        "name": "Pristine",
+        "artists": [
+            {
+                "name": "MyceliumBug",
+                "id": "4Ck1JIZA91251fV2hyHGHK"
+            }
+        ],
+        "played_at": "2025-11-24T14:19:54.279Z",
+        "period": "manha",
+        "duration_ms": 116637,
+        "genres": [
+            "lo-fi",
+            "jazz beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.934,
+            "danceability": 0.564,
+            "energy": 0.116,
+            "instrumentalness": 0.942,
+            "key": 0,
+            "liveness": 0.106,
+            "loudness": -20.799,
+            "mode": 1,
+            "speechiness": 0.0564,
+            "tempo": 57.99,
+            "valence": 0.0394
+        }
+    },
+    {
+        "id": "7zlGH7MbWP38wQRtLoTkhu",
+        "name": "a gentle reminder",
+        "artists": [
+            {
+                "name": "Laffey",
+                "id": "7LWdcPFBFcRaamGjIJbPV7"
+            }
+        ],
+        "played_at": "2025-11-24T14:17:58.176Z",
+        "period": "manha",
+        "duration_ms": 134396,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "006izA2xV3TS2IEIiFPQYM",
+        "name": "searching",
+        "artists": [
+            {
+                "name": "Bcalm",
+                "id": "7M4y7qvcYja7RcXNCGrjeP"
+            },
+            {
+                "name": "Dontcry",
+                "id": "3vzJueN7TkCtYpz1myVmDU"
+            }
+        ],
+        "played_at": "2025-11-24T14:15:42.114Z",
+        "period": "manha",
+        "duration_ms": 117931,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.97,
+            "danceability": 0.602,
+            "energy": 0.0914,
+            "instrumentalness": 0.941,
+            "key": 4,
+            "liveness": 0.0895,
+            "loudness": -23.097,
+            "mode": 1,
+            "speechiness": 0.0329,
+            "tempo": 116.036,
+            "valence": 0.039
+        }
+    },
+    {
+        "id": "3HRTIZBMrntqPxmpz6OR1r",
+        "name": "homesick",
+        "artists": [
+            {
+                "name": "inertia.",
+                "id": "3g0TdQT1NW2ZQUiertTxxH"
+            }
+        ],
+        "played_at": "2025-11-24T14:13:43.303Z",
+        "period": "manha",
+        "duration_ms": 133124,
+        "genres": [
+            "dark ambient",
+            "ambient"
+        ],
+        "audio_features": {
+            "acousticness": 0.922,
+            "danceability": 0.478,
+            "energy": 0.128,
+            "instrumentalness": 0.953,
+            "key": 2,
+            "liveness": 0.0726,
+            "loudness": -23.893,
+            "mode": 1,
+            "speechiness": 0.0277,
+            "tempo": 160.524,
+            "valence": 0.155
+        }
+    },
+    {
+        "id": "3H5jUF2yVPGATWBx6AlxQH",
+        "name": "Almost Home",
+        "artists": [
+            {
+                "name": "BVG",
+                "id": "6epVsx5GlfaQOg5cNe4fUP"
+            },
+            {
+                "name": "møndberg",
+                "id": "7i9PhtRTxJnGvgoOXgTox2"
+            }
+        ],
+        "played_at": "2025-11-24T14:11:29.533Z",
+        "period": "manha",
+        "duration_ms": 156825,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.855,
+            "danceability": 0.527,
+            "energy": 0.00319,
+            "instrumentalness": 0.907,
+            "key": 9,
+            "liveness": 0.319,
+            "loudness": -24.844,
+            "mode": 1,
+            "speechiness": 0.053,
+            "tempo": 150.067,
+            "valence": 0.0559
+        }
+    },
+    {
+        "id": "25TEYgD0DOHnArvVvYIA4L",
+        "name": "Gloomy",
+        "artists": [
+            {
+                "name": "Laffey",
+                "id": "7LWdcPFBFcRaamGjIJbPV7"
+            }
+        ],
+        "played_at": "2025-11-24T13:54:31.199Z",
+        "period": "manha",
+        "duration_ms": 120820,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.965,
+            "danceability": 0.577,
+            "energy": 0.283,
+            "instrumentalness": 0.873,
+            "key": 0,
+            "liveness": 0.105,
+            "loudness": -14.357,
+            "mode": 1,
+            "speechiness": 0.033,
+            "tempo": 95.977,
+            "valence": 0.0743
+        }
+    },
+    {
+        "id": "04oEi0iKDSaU1geTNUy8nC",
+        "name": "Celestial",
+        "artists": [
+            {
+                "name": "Intoku",
+                "id": "0Eoy1XlOfZ0xiHKayBoJbi"
+            },
+            {
+                "name": "Blvd.",
+                "id": "7A8Nmv0o36ae16AzUwpE9k"
+            }
+        ],
+        "played_at": "2025-11-24T13:51:48.602Z",
+        "period": "manha",
+        "duration_ms": 117142,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop"
+        ],
+        "audio_features": {
+            "acousticness": 0.982,
+            "danceability": 0.613,
+            "energy": 0.0618,
+            "instrumentalness": 0.91,
+            "key": 1,
+            "liveness": 0.112,
+            "loudness": -22.73,
+            "mode": 1,
+            "speechiness": 0.029,
+            "tempo": 65.018,
+            "valence": 0.0579
+        }
+    },
+    {
+        "id": "0SNeQ0dyK9VBpqjDewpnDQ",
+        "name": "Noiseless",
+        "artists": [
+            {
+                "name": "luv pug",
+                "id": "5oYQJceaUGHcz6d7TGry4q"
+            },
+            {
+                "name": "Berezy",
+                "id": "3XrRt4tc8xQk7ANDbJjZsv"
+            },
+            {
+                "name": "Spaniel Mac",
+                "id": "3mwsqk2Ccx0YemdC8FSz30"
+            }
+        ],
+        "played_at": "2025-11-24T13:49:59.860Z",
+        "period": "manha",
+        "duration_ms": 147692,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.958,
+            "danceability": 0.604,
+            "energy": 0.104,
+            "instrumentalness": 0.901,
+            "key": 11,
+            "liveness": 0.114,
+            "loudness": -20.699,
+            "mode": 1,
+            "speechiness": 0.0293,
+            "tempo": 104.059,
+            "valence": 0.0511
+        }
+    },
+    {
+        "id": "7c9zubjktm2D4LrbZdldgw",
+        "name": "Silent Emotions",
+        "artists": [
+            {
+                "name": "Dimension 32",
+                "id": "46RYzJ2442SuhtOTl281nz"
+            },
+            {
+                "name": "softy",
+                "id": "0wcen0V8FgQu6xYupnZMbB"
+            }
+        ],
+        "played_at": "2025-11-24T13:47:22.043Z",
+        "period": "manha",
+        "duration_ms": 158455,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.98,
+            "danceability": 0.657,
+            "energy": 0.156,
+            "instrumentalness": 0.923,
+            "key": 11,
+            "liveness": 0.111,
+            "loudness": -18.942,
+            "mode": 1,
+            "speechiness": 0.0335,
+            "tempo": 120.098,
+            "valence": 0.0546
+        }
+    },
+    {
+        "id": "6HrnXZcK9sdMtubCx2JY2n",
+        "name": "Ether",
+        "artists": [
+            {
+                "name": "herman.",
+                "id": "3WyJSGYPoo86oOCSCcWNr6"
+            }
+        ],
+        "played_at": "2025-11-24T13:44:43.932Z",
+        "period": "manha",
+        "duration_ms": 138620,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop"
+        ],
+        "audio_features": {
+            "acousticness": 0.958,
+            "danceability": 0.431,
+            "energy": 0.0545,
+            "instrumentalness": 0.928,
+            "key": 4,
+            "liveness": 0.0942,
+            "loudness": -32.687,
+            "mode": 0,
+            "speechiness": 0.0388,
+            "tempo": 116.029,
+            "valence": 0.0331
+        }
+    },
+    {
+        "id": "2u0CNVsQB9lDtAYO0u2Y32",
+        "name": "Sunken Stasis",
+        "artists": [
+            {
+                "name": "Casiio",
+                "id": "5zUSfxfP1NETZiaWt0Ui0a"
+            },
+            {
+                "name": "Kainbeats",
+                "id": "4n9z9czt00gzw36hdoVU3G"
+            }
+        ],
+        "played_at": "2025-11-24T13:42:24.305Z",
+        "period": "manha",
+        "duration_ms": 128213,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.97,
+            "danceability": 0.478,
+            "energy": 0.0934,
+            "instrumentalness": 0.914,
+            "key": 6,
+            "liveness": 0.111,
+            "loudness": -23.132,
+            "mode": 1,
+            "speechiness": 0.0301,
+            "tempo": 120.21,
+            "valence": 0.0556
+        }
+    },
+    {
+        "id": "5nvHuABWcof9NWXDDjeaZx",
+        "name": "Floating To You",
+        "artists": [
+            {
+                "name": "Pierson Booth",
+                "id": "45BqLp2kWLyeljj3x0WBER"
+            },
+            {
+                "name": "Late Night Tones",
+                "id": "52wkMMF7s4aXTW4WYKvKmC"
+            }
+        ],
+        "played_at": "2025-11-24T13:40:19.398Z",
+        "period": "manha",
+        "duration_ms": 128727,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.987,
+            "danceability": 0.343,
+            "energy": 0.0649,
+            "instrumentalness": 0.932,
+            "key": 4,
+            "liveness": 0.144,
+            "loudness": -20.382,
+            "mode": 1,
+            "speechiness": 0.0323,
+            "tempo": 109.583,
+            "valence": 0.0781
+        }
+    },
+    {
+        "id": "158FqxI6AEwYn1g7ZosrUA",
+        "name": "lost for words",
+        "artists": [
+            {
+                "name": "fnonose",
+                "id": "74yvhBPUU5nloVsshHE95q"
+            }
+        ],
+        "played_at": "2025-11-24T13:38:14.549Z",
+        "period": "manha",
+        "duration_ms": 137586,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.951,
+            "danceability": 0.663,
+            "energy": 0.109,
+            "instrumentalness": 0.909,
+            "key": 5,
+            "liveness": 0.176,
+            "loudness": -24.506,
+            "mode": 1,
+            "speechiness": 0.0316,
+            "tempo": 116.083,
+            "valence": 0.0523
+        }
+    },
+    {
+        "id": "4cfQKv2UHJcgtxHwe92k8z",
+        "name": "Moonlit",
+        "artists": [
+            {
+                "name": "Juliàn",
+                "id": "2SJLGPoAJhy9Id6N8oAftk"
+            }
+        ],
+        "played_at": "2025-11-24T13:35:47.163Z",
+        "period": "manha",
+        "duration_ms": 136000,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.942,
+            "danceability": 0.439,
+            "energy": 0.135,
+            "instrumentalness": 0.804,
+            "key": 11,
+            "liveness": 0.389,
+            "loudness": -22.216,
+            "mode": 0,
+            "speechiness": 0.0271,
+            "tempo": 90.033,
+            "valence": 0.0395
+        }
+    },
+    {
+        "id": "2DEKuwKrFK7Jcj2LbTyM0t",
+        "name": "Hazy Morning",
+        "artists": [
+            {
+                "name": "herman.",
+                "id": "3WyJSGYPoo86oOCSCcWNr6"
+            }
+        ],
+        "played_at": "2025-11-24T13:33:34.647Z",
+        "period": "manha",
+        "duration_ms": 200000,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop"
+        ],
+        "audio_features": {
+            "acousticness": 0.961,
+            "danceability": 0.498,
+            "energy": 0.0513,
+            "instrumentalness": 0.878,
+            "key": 11,
+            "liveness": 0.104,
+            "loudness": -28.953,
+            "mode": 0,
+            "speechiness": 0.0386,
+            "tempo": 120.038,
+            "valence": 0.0731
+        }
+    },
+    {
+        "id": "7dTdOU1LSFBWT6R9VqPdiz",
+        "name": "raindrops",
+        "artists": [
+            {
+                "name": "Bcalm",
+                "id": "7M4y7qvcYja7RcXNCGrjeP"
+            },
+            {
+                "name": "Dontcry",
+                "id": "3vzJueN7TkCtYpz1myVmDU"
+            }
+        ],
+        "played_at": "2025-11-24T13:30:10.220Z",
+        "period": "manha",
+        "duration_ms": 147692,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.96,
+            "danceability": 0.328,
+            "energy": 0.0403,
+            "instrumentalness": 0.92,
+            "key": 3,
+            "liveness": 0.0881,
+            "loudness": -22.03,
+            "mode": 1,
+            "speechiness": 0.0338,
+            "tempo": 103.92,
+            "valence": 0.044
+        }
+    },
+    {
+        "id": "1OfGbWYXR52Qyc6zcNFvRo",
+        "name": "In Circles",
+        "artists": [
+            {
+                "name": "slowburn",
+                "id": "4wSDv48fN9mItDjtMpSEDo"
+            }
+        ],
+        "played_at": "2025-11-24T13:27:41.761Z",
+        "period": "manha",
+        "duration_ms": 136420,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.985,
+            "danceability": 0.5,
+            "energy": 0.144,
+            "instrumentalness": 0.962,
+            "key": 8,
+            "liveness": 0.108,
+            "loudness": -23.384,
+            "mode": 1,
+            "speechiness": 0.0394,
+            "tempo": 105.867,
+            "valence": 0.063
+        }
+    },
+    {
+        "id": "40K39hS25QapNKMmIVOsfq",
+        "name": "Before the Stars",
+        "artists": [
+            {
+                "name": "Gerardo Millán",
+                "id": "3Te1e4bESVFb1KcrMSmvhC"
+            }
+        ],
+        "played_at": "2025-11-24T13:25:24.543Z",
+        "period": "manha",
+        "duration_ms": 158625,
+        "genres": [
+            "lo-fi"
+        ],
+        "audio_features": {
+            "acousticness": 0.976,
+            "danceability": 0.571,
+            "energy": 0.0879,
+            "instrumentalness": 0.96,
+            "key": 1,
+            "liveness": 0.133,
+            "loudness": -17.464,
+            "mode": 1,
+            "speechiness": 0.0687,
+            "tempo": 64.654,
+            "valence": 0.193
+        }
+    },
+    {
+        "id": "3oKypHZJK9jxgCm00l4uAO",
+        "name": "New Beginnings",
+        "artists": [
+            {
+                "name": "Laffey",
+                "id": "7LWdcPFBFcRaamGjIJbPV7"
+            }
+        ],
+        "played_at": "2025-11-24T13:22:45.344Z",
+        "period": "manha",
+        "duration_ms": 193068,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.908,
+            "danceability": 0.637,
+            "energy": 0.117,
+            "instrumentalness": 0.885,
+            "key": 1,
+            "liveness": 0.154,
+            "loudness": -16.078,
+            "mode": 1,
+            "speechiness": 0.041,
+            "tempo": 110.097,
+            "valence": 0.147
+        }
+    },
+    {
+        "id": "3trAKZGVKq0GL3dhk5s9Ee",
+        "name": "Lanterns",
+        "artists": [
+            {
+                "name": "Bcalm",
+                "id": "7M4y7qvcYja7RcXNCGrjeP"
+            },
+            {
+                "name": "Hendy",
+                "id": "6McvQxkxDcQzLzRdDDhbMd"
+            }
+        ],
+        "played_at": "2025-11-24T13:19:34.169Z",
+        "period": "manha",
+        "duration_ms": 129229,
+        "genres": [
+            "lo-fi",
+            "lo-fi hip hop",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.957,
+            "danceability": 0.458,
+            "energy": 0.0805,
+            "instrumentalness": 0.922,
+            "key": 11,
+            "liveness": 0.0874,
+            "loudness": -25.657,
+            "mode": 1,
+            "speechiness": 0.0301,
+            "tempo": 103.914,
+            "valence": 0.0383
+        }
+    },
+    {
+        "id": "1wZLm8gdWKNGdcyPauf3ip",
+        "name": "Rain Inside",
+        "artists": [
+            {
+                "name": "softy",
+                "id": "0wcen0V8FgQu6xYupnZMbB"
+            },
+            {
+                "name": "Osaki",
+                "id": "5mBv1P6ffkM2YlJvsBJlze"
+            }
+        ],
+        "played_at": "2025-11-24T13:17:43.073Z",
+        "period": "manha",
+        "duration_ms": 130285,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.918,
+            "danceability": 0.604,
+            "energy": 0.258,
+            "instrumentalness": 0.888,
+            "key": 0,
+            "liveness": 0.116,
+            "loudness": -16.881,
+            "mode": 1,
+            "speechiness": 0.0493,
+            "tempo": 139.881,
+            "valence": 0.0778
+        }
+    },
+    {
+        "id": "5DxGmEmGh9nkQqawRS4vSI",
+        "name": "Part of Us",
+        "artists": [
+            {
+                "name": "Dosi",
+                "id": "5p2HHGakKOJCICf9fnfnQ9"
+            }
+        ],
+        "played_at": "2025-11-24T13:15:10.822Z",
+        "period": "manha",
+        "duration_ms": 204444,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.911,
+            "danceability": 0.592,
+            "energy": 0.151,
+            "instrumentalness": 0.892,
+            "key": 9,
+            "liveness": 0.115,
+            "loudness": -21.886,
+            "mode": 1,
+            "speechiness": 0.0309,
+            "tempo": 108.014,
+            "valence": 0.0397
+        }
+    },
+    {
+        "id": "65tYfa6cvCaVUyT6o44RLn",
+        "name": "a place to call home",
+        "artists": [
+            {
+                "name": "fnonose",
+                "id": "74yvhBPUU5nloVsshHE95q"
+            },
+            {
+                "name": "Dontcry",
+                "id": "3vzJueN7TkCtYpz1myVmDU"
+            }
+        ],
+        "played_at": "2025-11-24T13:11:45.288Z",
+        "period": "manha",
+        "duration_ms": 161111,
+        "genres": [
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.968,
+            "danceability": 0.49,
+            "energy": 0.0711,
+            "instrumentalness": 0.836,
+            "key": 2,
+            "liveness": 0.104,
+            "loudness": -25.241,
+            "mode": 0,
+            "speechiness": 0.028,
+            "tempo": 108.059,
+            "valence": 0.0412
+        }
+    },
+    {
+        "id": "70n2h3hKWdnJvYa2jHGiRS",
+        "name": "Communion",
+        "artists": [
+            {
+                "name": "Project AER",
+                "id": "0iMWUBpWAGKAenBVePrZFP"
+            }
+        ],
+        "played_at": "2025-11-24T13:09:03.833Z",
+        "period": "manha",
+        "duration_ms": 148055,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.979,
+            "danceability": 0.578,
+            "energy": 0.0485,
+            "instrumentalness": 0.927,
+            "key": 9,
+            "liveness": 0.0977,
+            "loudness": -23.475,
+            "mode": 1,
+            "speechiness": 0.0293,
+            "tempo": 107.955,
+            "valence": 0.0535
+        }
+    },
+    {
+        "id": "6gCXtjAJoRBjcA4L9ZQEI4",
+        "name": "Comfort",
+        "artists": [
+            {
+                "name": "Laffey",
+                "id": "7LWdcPFBFcRaamGjIJbPV7"
+            }
+        ],
+        "played_at": "2025-11-24T13:06:35.556Z",
+        "period": "manha",
+        "duration_ms": 154191,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.95,
+            "danceability": 0.577,
+            "energy": 0.118,
+            "instrumentalness": 0.935,
+            "key": 2,
+            "liveness": 0.109,
+            "loudness": -20.292,
+            "mode": 1,
+            "speechiness": 0.0625,
+            "tempo": 116.028,
+            "valence": 0.321
+        }
+    },
+    {
+        "id": "4lFj5dEADvqvchqd5gbWTT",
+        "name": "Sunrise Echoes",
+        "artists": [
+            {
+                "name": "Hoogway",
+                "id": "1Mh9G47YfuaLdQs44voLrQ"
+            }
+        ],
+        "played_at": "2025-11-24T13:04:01.808Z",
+        "period": "manha",
+        "duration_ms": 146000,
+        "genres": [
+            "lo-fi hip hop",
+            "lo-fi",
+            "lo-fi beats"
+        ],
+        "audio_features": {
+            "acousticness": 0.719,
+            "danceability": 0.535,
+            "energy": 0.189,
+            "instrumentalness": 0.081,
+            "key": 9,
+            "liveness": 0.364,
+            "loudness": -18.587,
+            "mode": 0,
+            "speechiness": 0.0323,
+            "tempo": 119.98,
+            "valence": 0.05
+        }
+    },
+    {
+        "id": "4oHNrw8qHWWrjJiSOYliWU",
+        "name": "Mauro, o Antagonista",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T23:25:28.758Z",
+        "period": "noite",
+        "duration_ms": 230137,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "6Cn91URD10GzBAcvi3C6fr",
+        "name": "Sr. e Sra. Montenegro",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T22:12:44.695Z",
+        "period": "noite",
+        "duration_ms": 192000,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "0P5Vg3FLAaJtxBeNEJxLSM",
+        "name": "Alice e o Jaguadarte",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T22:08:44.745Z",
+        "period": "noite",
+        "duration_ms": 243333,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "0LfNXeHmmaqzvLOg2PxoUu",
+        "name": "Furacão Elis",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T22:04:44.646Z",
+        "period": "noite",
+        "duration_ms": 198000,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "3zBBwhwmSfq86kKCrsH14B",
+        "name": "O Legado de Pryor",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T22:01:44.760Z",
+        "period": "noite",
+        "duration_ms": 139523,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "2hHskehXzvYivgQm88lgLR",
+        "name": "Jay Jay",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            },
+            {
+                "name": "Lezin",
+                "id": "2JcdqbrYd99HWzPaBRCSfp"
+            }
+        ],
+        "played_at": "2025-11-24T21:59:14.562Z",
+        "period": "noite",
+        "duration_ms": 193663,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "3hgdjjUE7JKyo7o7xOyX9q",
+        "name": "O Sonho de Brida",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            },
+            {
+                "name": "Major RD",
+                "id": "76hYPcWML9NGEh8LashwT5"
+            }
+        ],
+        "played_at": "2025-11-24T21:56:15.356Z",
+        "period": "noite",
+        "duration_ms": 197140,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "3uQAMEuApaB49pk2pK1R2w",
+        "name": "LULU (incidental O Último Romântico)",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            },
+            {
+                "name": "Lulu Santos",
+                "id": "0A1oy7PC7fdzURgaLaWkL1"
+            }
+        ],
+        "played_at": "2025-11-24T21:52:44.924Z",
+        "period": "noite",
+        "duration_ms": 160000,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "7ltLagEe2E8WRKf6zzgAaF",
+        "name": "Demar Derozan",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T21:50:15.104Z",
+        "period": "noite",
+        "duration_ms": 176969,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    },
+    {
+        "id": "2PcFyzTH1KFcyvjT6keZaj",
+        "name": "MacGyver",
+        "artists": [
+            {
+                "name": "Jotapê",
+                "id": "6SZQlj3zcSmJk5uBaMiwGM"
+            },
+            {
+                "name": "Papatinho",
+                "id": "0iZz25uH5PLaShpqq84uYv"
+            }
+        ],
+        "played_at": "2025-11-24T21:47:15.764Z",
+        "period": "noite",
+        "duration_ms": 181258,
+        "genres": [
+            "brazilian trap",
+            "brazilian hip hop",
+            "boom bap"
+        ],
+        "audio_features": null
+    }
+]
